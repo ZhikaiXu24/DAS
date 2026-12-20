@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="86" height="32" viewBox="0 0 86 32">
-  <rect x=".5" y=".5" width="85" height="31" rx="15.5" fill="#fffcf7" stroke="#dfd6cb"/>
-  <g transform="translate(12 7.5) scale(.7)" fill="none" stroke="#a52b25" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5h9l5 5V22H5zM14 3v5h5M8.5 12.5h7M8.5 16h5"/></g>
-  <text x="54" y="21" fill="#312520" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle" font-size="13">Paper</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="36" viewBox="0 0 133 36" role="img">
+<title>arXiv</title>
+
+<style>
+.ink{fill:#211e1c}.red{fill:#a02522}.muted{fill:#655e58}.thread{color:#aa2823}.pill{fill:#fffdfa;stroke:#ded8d2}.icon{stroke:#a02522}
+@media (prefers-color-scheme:dark){.ink{fill:#f6f2ef}.red{fill:#fc9182}.muted{fill:#c8bfba}.thread{color:#fc9182}.pill{fill:#1e2024;stroke:#484747}.icon{stroke:#fc9182}}
+</style>
+<rect class="pill" x="2.5" y=".5" width="128" height="35" rx="17.5"/>
+<g class="icon" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" transform="translate(36,9) scale(.75)"><path d="M5 2.5h9l5 5V22H5zM14 3v5h5M8.5 12.5h7M8.5 16h5"/></g><path class="ink" d="M63.65 23.17Q62.76 23.17 62.17 22.87Q61.57 22.57 61.29 22.07Q61 21.57 61 20.96Q61 20.29 61.35 19.78Q61.7 19.27 62.4 18.99Q63.09 18.71 64.11 18.71H65.92Q65.92 18.14 65.76 17.77Q65.61 17.39 65.28 17.2Q64.96 17.01 64.43 17.01Q63.85 17.01 63.44 17.28Q63.02 17.54 62.93 18.08H61.2Q61.28 17.3 61.72 16.74Q62.15 16.19 62.87 15.88Q63.58 15.57 64.44 15.57Q65.47 15.57 66.19 15.92Q66.92 16.27 67.3 16.92Q67.68 17.57 67.68 18.51V23H66.18L66 21.85Q65.85 22.13 65.63 22.38Q65.41 22.62 65.12 22.8Q64.83 22.97 64.47 23.07Q64.1 23.17 63.65 23.17ZM64.05 21.79Q64.45 21.79 64.78 21.64Q65.1 21.49 65.33 21.21Q65.56 20.94 65.7 20.59Q65.83 20.25 65.86 19.86V19.84H64.3Q63.79 19.84 63.47 19.96Q63.15 20.09 63 20.31Q62.86 20.54 62.86 20.82Q62.86 21.13 63.01 21.35Q63.15 21.56 63.42 21.68Q63.69 21.79 64.05 21.79ZM69.31 23V15.74H70.88L71.03 17.09Q71.3 16.62 71.69 16.28Q72.07 15.94 72.59 15.76Q73.12 15.57 73.76 15.57V17.43H73.14Q72.71 17.43 72.33 17.53Q71.95 17.64 71.66 17.88Q71.38 18.12 71.23 18.53Q71.07 18.94 71.07 19.55V23ZM74.38 23 77.53 17.9 74.35 12.92H76.38L78.66 16.51L80.77 12.92H82.75L79.61 17.97L82.82 23H80.79L78.49 19.36L76.38 23ZM84.13 23V15.74H85.89V23ZM85.01 14.61Q84.53 14.61 84.22 14.32Q83.91 14.02 83.91 13.58Q83.91 13.13 84.22 12.85Q84.53 12.56 85.01 12.56Q85.5 12.56 85.81 12.85Q86.13 13.13 86.13 13.58Q86.13 14.02 85.81 14.32Q85.5 14.61 85.01 14.61ZM89.67 23 86.99 15.74H88.84L90.74 21.33L92.65 15.74H94.47L91.79 23Z"/>
 </svg>
