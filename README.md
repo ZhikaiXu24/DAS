@@ -9,8 +9,8 @@
 
 <sup>1</sup>Zhejiang&nbsp;University &ensp; <sup>2</sup>Shanghai&nbsp;Jiao&nbsp;Tong&nbsp;University &ensp; <sup>&#9993;&#65038;</sup>&nbsp;Corresponding&nbsp;author
 
-<a href="https://zhikaixu24.github.io/projects/DAS/"><img src="assets/links/project.svg" alt="Website" /></a>&nbsp;<a href="https://arxiv.org/abs/2608.18034"><img src="assets/links/paper.svg" alt="arXiv" /></a>
-<a href="https://zhikaixu24.github.io/projects/DAS/#manuscripts"><img src="assets/links/surveys.svg" alt="220 surveys" /></a>&nbsp;<a href="https://zhikaixu24.github.io/projects/DAS/#benchmark"><img src="assets/links/das-bench.svg" alt="DAS-Bench" /></a>
+<a href="https://zhikaixu24.github.io/projects/DAS/"><img width="158" src="assets/links/project.svg" alt="Website" /></a>&nbsp;<a href="https://arxiv.org/abs/2608.18034"><img width="158" src="assets/links/paper.svg" alt="arXiv" /></a>
+<a href="https://zhikaixu24.github.io/projects/DAS/#manuscripts"><img width="158" src="assets/links/surveys.svg" alt="220 surveys" /></a>&nbsp;<a href="https://zhikaixu24.github.io/projects/DAS/#benchmark"><img width="158" src="assets/links/das-bench.svg" alt="DAS-Bench" /></a>
 
 [Highlights](#highlights) · [Method](#how-das-writes-a-survey) · [Results](#das-bench) · [Citation](#citation)
 
