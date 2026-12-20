@@ -44,7 +44,7 @@ cp -n .env.example .env
 das
 ```
 
-**Output** &nbsp; `runs/<run-id>/survey.pdf` &nbsp; · &nbsp; [Sample PDF](https://zhikaixu24.github.io/projects/DAS/examples/benchmark/pdfs/DAS/001.pdf) &nbsp; · &nbsp; [Use your own papers](das-method/src/retrieval/README.md#use-your-own-papers)
+**Output** &nbsp; `runs/<run-id>/survey.pdf` &nbsp; · &nbsp; [Sample&nbsp;PDF](https://zhikaixu24.github.io/projects/DAS/examples/benchmark/pdfs/DAS/001.pdf) &nbsp; · &nbsp; [Use&nbsp;your&nbsp;own&nbsp;papers](das-method/src/retrieval/README.md#use-your-own-papers)
 
 ## ✨ Highlights
 
@@ -77,12 +77,12 @@ The original preprint is available on [arXiv](https://arxiv.org/abs/2608.18034).
 
 | Component | Status | Contents |
 |---|---|---|
-| [DAS-Method](das-method/) | ✅ Released | Survey generation, review, figures, tables and PDF compilation. |
-| [DAS-Eval](das-eval/) | ✅ Released | Input preparation and evaluation across 16 criteria. |
-| DAS-Bench ([Topics](das-eval/src/resources/topics.json) · [Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench)) | ✅ Released | Benchmark topics, results and human reference surveys on the [project page](https://zhikaixu24.github.io/projects/DAS/#benchmark). |
-| [DAS-2M](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M) | ✅ Released | Structured paper metadata on Hugging Face. |
-| [Surveys by DAS](https://zhikaixu24.github.io/projects/DAS/#manuscripts) | ✅ Released | 220 complete surveys across ten collections. |
-| Additional sources | ⏳ Planned | Extend coverage beyond arXiv. |
+| [DAS-Method](das-method/) | ✅&nbsp;Released | Survey generation, review, figures, tables and PDF compilation. |
+| [DAS-Eval](das-eval/) | ✅&nbsp;Released | Input preparation and evaluation across 16 criteria. |
+| DAS-Bench ([Topics](das-eval/src/resources/topics.json) · [Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench)) | ✅&nbsp;Released | Benchmark topics, results and human reference surveys on the [project page](https://zhikaixu24.github.io/projects/DAS/#benchmark). |
+| [DAS-2M](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M) | ✅&nbsp;Released | Structured paper metadata on Hugging Face. |
+| [Surveys by DAS](https://zhikaixu24.github.io/projects/DAS/#manuscripts) | ✅&nbsp;Released | 220 complete surveys across ten collections. |
+| Additional sources | ⏳&nbsp;Planned | Extend coverage beyond arXiv. |
 
 ## 🧭 DAS-Method
 
@@ -178,7 +178,7 @@ Among systems evaluated on all 30 topics, **DAS ranks first in all four dimensio
 
 The table compares the documented capabilities of seven automated survey generation systems. A check mark indicates documented support. A cross means the capability is absent or undocumented.
 
-| System | Corpus | Text | Reuse | Tax. | Route | Plan | Loop | Scope | Retry | Fig. | PDF |
+| <sub>System</sub> | <sub>Corpus</sub> | <sub>Text</sub> | <sub>Reuse</sub> | <sub>Tax.</sub> | <sub>Route</sub> | <sub>Plan</sub> | <sub>Loop</sub> | <sub>Scope</sub> | <sub>Retry</sub> | <sub>Fig.</sub> | <sub>PDF</sub> |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | AutoSurvey | 530K (CS) | × | × | × | × | × | × | × | × | × | × |
 | SurveyForge | 600K+20K (CS) | × | × | × | × | × | × | × | × | × | × |
