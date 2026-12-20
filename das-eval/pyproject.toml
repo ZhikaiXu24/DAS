@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "das-eval"
+version = "0.1.0"
+description = "Evaluate academic surveys with TSQ, HDQ, MAR and BSC"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.70,<3",
+    "Pillow>=10",
+    "PyMuPDF>=1.23",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.scripts]
+das-eval = "das_eval.cli:main"
+
+[project.optional-dependencies]
+prepare = ["loguru>=0.7", "tqdm>=4.66"]
+
+[tool.setuptools]
+package-dir = {das_eval = "src"}
+packages = ["das_eval"]
+
+[tool.setuptools.package-data]
+das_eval = ["resources/*.json"]

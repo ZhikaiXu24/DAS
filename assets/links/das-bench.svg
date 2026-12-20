@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="32" viewBox="0 0 124 32">
+  <rect x=".5" y=".5" width="123" height="31" rx="15.5" fill="#fffcf7" stroke="#dfd6cb"/>
+  <g transform="translate(12 7.5) scale(.7)" fill="none" stroke="#a52b25" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M8 17v-5m5 5V4m5 13V8"/></g>
+  <text x="73" y="21" fill="#312520" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle" font-size="13">DAS-Bench</text>
+</svg>

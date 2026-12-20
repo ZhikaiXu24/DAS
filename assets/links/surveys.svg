@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="32" viewBox="0 0 124 32">
+  <rect x=".5" y=".5" width="123" height="31" rx="15.5" fill="#fffcf7" stroke="#dfd6cb"/>
+  <g transform="translate(12 7.5) scale(.7)" fill="none" stroke="#a52b25" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v16m4-16v16m4-14v14m3-15 6 15m-5-10 3-1"/></g>
+  <text x="73" y="21" fill="#312520" font-family="Arial,Helvetica,sans-serif" font-weight="600" text-anchor="middle" font-size="13">220 surveys</text>
+</svg>

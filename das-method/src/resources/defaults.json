@@ -1,0 +1,95 @@
+{
+  "retrieval": {
+    "basename": "query_plan_hybrid_results",
+    "top_k": 1000,
+    "query_instruction": "Given a research survey query, retrieve relevant scientific papers from arXiv metadata."
+  },
+  "outline": {
+    "top_k": 300
+  },
+  "figure_sizes": {
+    "taxonomy": "16:9",
+    "trend": "16:9",
+    "figure3_internal_arch": "4:3",
+    "timeline": "4:3"
+  },
+  "workers": {
+    "structure_router": 4,
+    "main_writing": 4,
+    "figure3_internal_arch": 2,
+    "trend": 4,
+    "table_gen": 4,
+    "figureA_affiliation_llm": 4,
+    "t2i": 2,
+    "integrate_visual_refs": 4
+  },
+  "review": {
+    "max_loops": 5,
+    "max_direct_edits_per_paragraph": 2,
+    "max_paragraph_replans": 2,
+    "max_section_replans": 1,
+    "escalate_on_fast_check_rejection": true,
+    "save_review_events": true
+  },
+  "lancedb": {
+    "table_names": [
+      "meta_all_global"
+    ]
+  },
+  "embedding": {
+    "backend": "local",
+    "server_url": "",
+    "server_model": "qwen3-embedding-0.6b",
+    "local_model_path": "models/Qwen3-Embedding-0.6B",
+    "gpu_memory_utilization": 0.2,
+    "max_model_len": 8192
+  },
+  "model_clients": {
+    "timeout": 600,
+    "retries": 3,
+    "retry_sleep_base_seconds": 5
+  },
+  "llm_generation": {
+    "thinking": {
+      "max_tokens": 32768,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "presence_penalty": 0.0,
+      "top_k": 20,
+      "enable_thinking": true
+    },
+    "non_thinking": {
+      "max_tokens": 32768,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "presence_penalty": 1.5,
+      "top_k": 20,
+      "enable_thinking": false
+    }
+  },
+  "evidence_search": {
+    "mode": "off",
+    "max_per_paragraph": 0,
+    "max_per_section": 0
+  },
+  "t2i_api": {
+    "default_size": "16:9",
+    "timeout_seconds": 600
+  },
+  "retrieval_overrides": {
+    "workers": {
+      "structure_router": 20,
+      "main_writing": 18,
+      "trend": 20,
+      "table_gen": 15,
+      "figureA_affiliation_llm": 15,
+      "t2i": 10,
+      "integrate_visual_refs": 15
+    },
+    "evidence_search": {
+      "mode": "on",
+      "max_per_paragraph": 1,
+      "max_per_section": 2
+    }
+  }
+}

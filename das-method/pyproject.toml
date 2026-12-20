@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "das-method"
+version = "0.1.0"
+description = "Generate an illustrated academic survey from a ranked collection of papers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.30,<3",
+    "requests>=2.31,<3",
+    "json-repair>=0.30,<1",
+    "tqdm>=4.66,<5",
+    "Pillow>=10,<13",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.scripts]
+das = "das_method.cli:main"
+
+[project.optional-dependencies]
+retrieval = [
+    "numpy>=1.24,<3",
+    "pandas>=2,<3",
+    "pyarrow>=14,<24",
+    "lancedb>=0.20,<1",
+    "torch>=2.1,<3",
+    "transformers>=4.45,<6",
+    "accelerate>=0.30,<2",
+]
+index = ["vllm", "lancedb>=0.20,<1", "pyarrow>=14,<24", "numpy>=1.24,<3"]
+
+[tool.setuptools]
+package-dir = {das_method = "src"}
+packages = [
+    "das_method",
+    "das_method.stages",
+    "das_method.visuals",
+    "das_method.retrieval",
+]
+
+[tool.setuptools.package-data]
+das_method = ["resources/*.json", "resources/*.tex", "resources/prompts/*.txt", "retrieval/README.md"]
