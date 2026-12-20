@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="108" viewBox="0 0 820 108" role="img" aria-labelledby="title">
+  <title id="title">Two steps to generate a publication-oriented academic survey</title>
+  <style>
+    text { fill: #202734 }
+    .accent { fill: #A93E3D; font-weight: 700 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6fc }
+      .accent { fill: #ff817a }
+    }
+  </style>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="500">
+    <text x="410" y="41"><tspan class="accent">Two steps</tspan> to generate a</text>
+    <text x="410" y="93"><tspan class="accent">publication-oriented</tspan> academic survey</text>
+  </g>
+</svg>

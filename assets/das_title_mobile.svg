@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="202" viewBox="0 0 820 202" role="img" aria-labelledby="title desc">
+  <title id="title">Deep Academic Survey</title>
+  <desc id="desc">Stateful Agentic Orchestration over an Evolving Scholarly Metadata Lake</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      text, tspan[fill="#202734"] { fill: #f0f6fc }
+      tspan[fill="#A93E3D"] { fill: #ff817a }
+      tspan[fill="#E98524"] { fill: #ffb462 }
+      tspan[fill="#528A68"] { fill: #82cca2 }
+    }
+  </style>
+  <text x="410" y="73" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="70" font-weight="800" letter-spacing="-1.8">
+    <tspan fill="#A93E3D">D</tspan><tspan fill="#202734">eep </tspan><tspan fill="#E98524">A</tspan><tspan fill="#202734">cademic </tspan><tspan fill="#528A68">S</tspan><tspan fill="#202734">urvey:</tspan>
+  </text>
+  <text x="410" y="130" text-anchor="middle" fill="#374151" font-family="Inter, Arial, Helvetica, sans-serif" font-size="38" font-weight="650" letter-spacing="-0.75"><tspan x="410">Stateful Agentic Orchestration over an</tspan><tspan x="410" dy="46">Evolving Scholarly Metadata Lake</tspan></text>
+</svg>

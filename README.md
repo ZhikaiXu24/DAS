@@ -1,42 +1,34 @@
-<p align="center">
-  <a href="https://zhikaixu24.github.io/projects/DAS/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/das-dark.png">
-      <img src="assets/das-light.png" width="100%" alt="Deep Academic Survey (DAS)">
-    </picture>
-  </a><br>
-  <strong>Stateful Agentic Orchestration over an Evolving Scholarly Metadata Lake</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://zhikaixu24.github.io/">Zhikai&nbsp;Xu</a><sup>1</sup>
-  &nbsp; <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=m3KDreEAAAAJ">Zhucun&nbsp;Xue</a><sup>1</sup>
-  &nbsp; <a href="https://sjtuplayer.github.io/">Teng&nbsp;Hu</a><sup>2</sup>
-  &nbsp; <a href="https://scholar.google.com.hk/citations?hl=zh-CN&amp;user=xiK4nFUAAAAJ">Yabiao&nbsp;Wang</a><sup>1</sup>
-  &nbsp; <a href="https://scholar.google.com/citations?user=qYcgBbEAAAAJ">Yong&nbsp;Liu</a><sup>1</sup>
-  &nbsp; <a href="https://zhangzjn.github.io/">Jiangning&nbsp;Zhang</a><sup>1,✉</sup><br>
-  <sub>¹ Zhejiang University &nbsp; · &nbsp; ² Shanghai Jiao Tong University &ensp; ✉&nbsp;Corresponding&nbsp;author</sub>
-</p>
+<picture>
+  <source media="(max-width: 620px)" srcset="assets/das_title_mobile.svg" />
+  <img src="assets/das_title.svg" width="100%" alt="Deep Academic Survey: Stateful Agentic Orchestration over an Evolving Scholarly Metadata Lake" />
+</picture>
 
-<p align="center">
-  <a href="https://zhikaixu24.github.io/projects/DAS/"><img src="assets/links/project.svg" alt="Project" height="32"></a>
-  <a href="https://arxiv.org/abs/2608.18034"><img src="assets/links/paper.svg" alt="Paper" height="32"></a>
-  <a href="https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples"><img src="assets/links/surveys.svg" alt="220 surveys" height="32"></a>
-  <a href="https://huggingface.co/datasets/ZhikaiXu24/DAS-2M"><img src="assets/links/das-2m.svg" alt="DAS-2M" height="32"></a>
-  <a href="https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench"><img src="assets/links/das-bench.svg" alt="DAS-Bench" height="32"></a>
-</p>
+[Zhikai&nbsp;Xu](https://zhikaixu24.github.io/)<sup>1</sup> · [Zhucun&nbsp;Xue](https://scholar.google.com/citations?hl=zh-CN&user=m3KDreEAAAAJ)<sup>1</sup> · [Teng&nbsp;Hu](https://sjtuplayer.github.io/)<sup>2</sup> · [Yabiao&nbsp;Wang](https://scholar.google.com.hk/citations?hl=zh-CN&user=xiK4nFUAAAAJ)<sup>1</sup> · [Yong&nbsp;Liu](https://scholar.google.com/citations?user=qYcgBbEAAAAJ)<sup>1</sup> · [Jiangning&nbsp;Zhang](https://zhangzjn.github.io/)<sup>1,&#9993;</sup>
 
-<p align="center">
-  <a href="#generate-the-example-pdf">Quick&nbsp;start</a> &ensp; <a href="#overview">Overview</a> &ensp; <a href="#surveys-by-das">Surveys</a> &ensp; <a href="#das-bench">Results</a> &ensp; <a href="#releases">Releases</a> &ensp; <a href="#citation">Citation</a>
-</p>
+<sup>1</sup>Zhejiang&nbsp;University &nbsp;&nbsp; <sup>2</sup>Shanghai&nbsp;Jiao&nbsp;Tong&nbsp;University<br />
+<sup>&#9993;</sup>Corresponding author
+
+<a href="https://arxiv.org/abs/2608.18034"><img src="https://img.shields.io/badge/arXiv-Paper-B31B1B?logo=arxiv&logoColor=white" alt="arXiv Paper" /></a>
+<a href="https://huggingface.co/datasets/ZhikaiXu24/DAS-2M"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-DAS--2M-FF950D" alt="Hugging Face DAS-2M" /></a>
+<a href="https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-DAS--Bench-FF950D" alt="Hugging Face DAS-Bench" /></a>
+<a href="https://zhikaixu24.github.io/projects/DAS/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_DAS-Website-B750F0" alt="DAS Website" /></a>
+
+[Highlights](#-highlights) · [Overview](#-overview) · [Release](#-release) · [DAS-Method](#-das-method) · [DAS-Lake](#-das-lake) · [Surveys by DAS](#-surveys-by-das) · [DAS-Bench](#-das-bench) · [Installation](#-installation) · [Citation](#citation)
+
+</div>
 
 <a name="generate-the-example-pdf"></a>
 
-## Two steps to a publication-ready survey draft
+<h2 align="center">
+<picture>
+  <source media="(max-width: 620px)" srcset="assets/two_steps_mobile.svg" />
+  <img src="assets/two_steps.svg" width="100%" alt="Two steps to generate a publication-oriented academic survey" />
+</picture>
+</h2>
 
-Turn **300 papers** on tool use by LLM agents into an illustrated survey. [Preview a sample PDF](https://zhikaixu24.github.io/projects/DAS/examples/benchmark/pdfs/DAS/001.pdf).
-
-<img src="assets/steps/1.svg" width="22" alt="1"> &nbsp;**Clone and install**
+<img src="assets/steps/1.svg" width="22" alt="1" /> &nbsp;**Clone and install**
 
 ```bash
 git clone \
@@ -46,165 +38,206 @@ python -m pip install ./das-method
 cp -n .env.example .env
 ```
 
-<img src="assets/steps/2.svg" width="22" alt="2"> &nbsp;**Connect text and image APIs in [`.env`](.env.example)**
+<img src="assets/steps/2.svg" width="22" alt="2" /> &nbsp;**Connect text and image APIs in [`.env`](.env.example)**
 
 ```bash
 das
 ```
 
-Open **`runs/<run-id>/survey.pdf`** and check the claims and references before submission.
+**Output** &nbsp; `runs/<run-id>/survey.pdf` &nbsp; · &nbsp; [Sample PDF](https://zhikaixu24.github.io/projects/DAS/examples/benchmark/pdfs/DAS/001.pdf) &nbsp; · &nbsp; [Use your own papers](das-method/src/retrieval/README.md#use-your-own-papers)
 
-[Setup](das-method/README.md) · [Your papers](das-method/src/retrieval/README.md#use-your-own-papers) · [Resume](das-method/src/retrieval/README.md#resume-or-troubleshoot) · [Evaluation](das-eval/README.md)
+## ✨ Highlights
 
-<details>
-<summary>API requirements and offline checks</summary>
+- **DAS** generates **publication-oriented academic surveys** with an outline grounded in the literature, citations for individual claims, figures, tables and a compiled PDF.
+- **DAS-Lake** makes full-text profiles of **1.47 million arXiv papers** reusable across survey topics. **DAS-Harness** keeps plans and drafts separate so it can revise a single paragraph without rewriting the rest of the manuscript.
+- **DAS-Bench** covers **30 topics** across disciplines. Three model judges ranked DAS **first overall among nine systems**. In blind comparisons against four baselines, human reviewers preferred DAS in **90.1%** of cases.
 
-The example runs without a local GPU. It uses two OpenAI-compatible services.
+## 🔥 Continuous Updates
 
-- **Text** (`SURVEY_LLM_*`) requires streaming Chat Completions. The first request contains about 398,000 characters.
-- **Image generation** (`SURVEY_T2I_*`) uses `/images/generations`. The service should return `data[0].b64_json` or `data[0].url`.
+- ✅ **[2026-12-20]** We released [DAS-Method](das-method/) and the updated [DAS-Eval](das-eval/), with a runnable example based on 300 papers.
+- ✅ **[2026-08-20]** DAS-Bench was released on Hugging Face.
+- ✅ **[2026-08-14]** 220 surveys generated by DAS were released.
+- ✅ **[2026-08-08]** DAS-2M was released.
+- ✅ **[2026-08-08]** DAS-Bench and its evaluation toolkit were released.
+- ⏳ **Future work** includes articles from additional publishers and interactive author review.
 
-Run `das --check` to validate the local setup offline. Generation may incur API charges.
+The original preprint is available on [arXiv](https://arxiv.org/abs/2608.18034).
 
-</details>
+## 🔭 Overview
 
-## Overview
-
-**Deep Academic Survey (DAS)** builds an outline from the literature and connects each claim to supporting papers. It keeps paragraph plans, citation plans and drafts separate, so it can correct a citation or reorganize a subsection while preserving the rest of the manuscript.
-
-<p align="center">
-  <a href="assets/das_teaser.pdf"><img src="assets/das_teaser.png" width="336" alt="How DAS combines literature discovery, drafting and review to produce a survey"></a>
-  <a href="assets/das_overview.pdf"><img src="assets/das_overview.png" width="416" alt="DAS-Lake and DAS-Harness, from paper profiles and retrieval to revision and PDF assembly"></a>
-</p>
-
-- **DAS-Lake** stores reusable profiles of methods, experiments, findings and limitations. The study covers **1.47 million arXiv papers** from January 2020 through July 2026.
-- **DAS-Harness** assigns papers to sections and plans claims and citations before drafting. Reusing valid plans reduced repair calls by **38.7%** under the same review policy.
-
-<details>
-<summary><b>DAS-Method</b> · From papers to PDF</summary>
-
-- **Discovery.** DAS combines keyword and semantic search over DAS-Lake. The example starts with [300 preselected papers](das-method/src/resources/demo.json).
-- **Organization.** The planner builds a taxonomy from the selected papers. The router assigns each paper to every section it can support.
-- **Drafting.** DAS plans the purpose of each paragraph and the citations for each claim, then checks the draft against structural and formatting rules.
-- **Revision and assembly.** The reviewer can request a direct edit, a new paragraph plan or a new subsection plan. DAS compiles the revised text, figures, tables and bibliography into a PDF.
-
-[Explore the method](https://zhikaixu24.github.io/projects/DAS/#method) · [Build a search index](das-method/src/retrieval/README.md#build-an-index) · [Read the source guide](das-method/README.md#source-guide)
-
-</details>
-
-<details>
-<summary><b>System capabilities</b> · Seven systems</summary>
-
-The comparison covers AutoSurvey, SurveyForge, SurveyX, InteractiveSurvey, LiRA, DeepSurvey and DAS. Each row lists the systems that document the capability.
-
-| Capability | Systems |
-|:--|:--|
-| Structured extraction from full text | SurveyX, DeepSurvey, DAS |
-| Reuse of paper profiles across topics | DAS |
-| Taxonomy grounded in candidate papers | SurveyX, InteractiveSurvey, DeepSurvey, DAS |
-| Paper-to-section routing | SurveyX, DeepSurvey, DAS |
-| Claim planning | DAS |
-| Review and revision loop | LiRA, DeepSurvey, DAS |
-| Replanning only the affected text | DAS |
-| Automatic retries after rule checks | SurveyX, DeepSurvey, DAS |
-| Figures tailored to manuscript content | DAS |
-| Compiled PDF | SurveyX, InteractiveSurvey, DAS |
-
-</details>
-
-## Surveys by DAS
-
-Browse **[220 complete surveys](https://zhikaixu24.github.io/projects/DAS/#manuscripts)** across ten collections. Try [reasoning with foundation models](https://zhikaixu24.github.io/projects/DAS/examples/gallery/1_Foundation%20Model/009_foundation_models_as_general_purpose_reasoning_engines.pdf), [long-form video synthesis](https://zhikaixu24.github.io/projects/DAS/examples/gallery/4_Generative%20AI/087_long_video_generation.pdf) or [robot imitation learning](https://zhikaixu24.github.io/projects/DAS/examples/gallery/6_Embodied%20AI%20Robotics/153_robot_imitation_learning.pdf).
+**Deep Academic Survey (DAS)** is a stateful agentic framework for **publication-oriented academic survey generation**. It separates reusable knowledge about each paper from decisions about how to organize a particular survey. **DAS-Lake** stores methods, experimental settings, findings and limitations extracted from full texts. **DAS-Harness** organizes the literature into research directions, assigns papers to sections and plans claims with supporting citations. When a reviewer finds a problem, DAS revisits the affected plans and drafts while preserving the rest of the manuscript.
 
 <p align="center">
-  <a href="https://zhikaixu24.github.io/projects/DAS/#manuscripts"><img src="assets/das_github_preview.png" width="650" alt="First pages of ten surveys generated by DAS"></a>
+  <a href="assets/das_teaser.pdf">
+    <img src="assets/das_teaser.png" width="700" alt="Comparison between existing research systems and DAS" />
+  </a>
 </p>
 
-<details>
-<summary><b>Browse all 10 collections on GitHub</b></summary>
+## 📦 Release
 
-| Collection | IDs | Surveys |
-|:--|:--|--:|
-| [Foundation models](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/1_Foundation%20Model) | 001–020 | 20 |
-| [Vision foundation models](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/2_Vision%20Foundation%20Model) | 021–045 | 25 |
-| [Multimodal large models](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/3_Multimodal%20Large%20Models) | 046–075 | 30 |
-| [Generative AI, diffusion and video](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/4_Generative%20AI) | 076–100 | 25 |
-| [3D and spatial intelligence](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/5_3D%20Spatial%20Intelligence) | 101–125 | 25 |
-| [Embodied AI and robotics](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/6_Embodied%20AI%20Robotics) | 126–160 | 35 |
-| [Agents and reasoning](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/7_AI%20Agent%20Reasoning) | 161–180 | 20 |
-| [Data-centric AI](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/8_Data-centric%20AI) | 181–195 | 15 |
-| [Cross-disciplinary topics](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/9_Emerging%20Cross-disciplinary%20Topics) | 196–200 | 5 |
-| [Top 20 high-potential topics](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/TOP_Popularity) | 201–220 | 20 |
+| Component | Status | Contents |
+|---|---|---|
+| [DAS-Method](das-method/) | ✅ Released | Survey generation, review, figures, tables and PDF compilation. |
+| [DAS-Eval](das-eval/) | ✅ Released | Input preparation and evaluation across 16 criteria. |
+| DAS-Bench ([Topics](das-eval/src/resources/topics.json) · [Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench)) | ✅ Released | Benchmark topics, results and human reference surveys on the [project page](https://zhikaixu24.github.io/projects/DAS/#benchmark). |
+| [DAS-2M](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M) | ✅ Released | Structured paper metadata on Hugging Face. |
+| [Surveys by DAS](https://zhikaixu24.github.io/projects/DAS/#manuscripts) | ✅ Released | 220 complete surveys across ten collections. |
+| Additional sources | ⏳ Planned | Extend coverage beyond arXiv. |
 
-</details>
+## 🧭 DAS-Method
 
-## DAS-Bench
+**DAS maintains a shared manuscript state** throughout literature discovery, organization, drafting, review and finalization. It records paragraph plans, claim and citation plans, and validated drafts separately. This lets the reviewer choose how much of a subsection to revisit.
 
-[**DAS-Bench**](https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench) covers [30 topics](das-eval/src/resources/topics.json), with 21 in computer science and nine in other fields. [**DAS-Eval**](das-eval/README.md) scores citations, synthesis, discourse and manuscript assembly using **16 criteria**.
+<p align="center">
+  <a href="assets/das_overview.pdf">
+    <img src="assets/das_overview.png" width="100%" alt="DAS-Lake and DAS-Harness, from hybrid retrieval and paper routing to review and PDF assembly" />
+  </a>
+</p>
 
-All three model judges ranked DAS **first overall among nine systems**. In blind comparisons against four baselines, human reviewers preferred DAS by majority vote in **100 of 111** cases (90.1%).
+1. **Evolving literature metadata lake.** MinerU parses each paper. An extractor builds a reusable profile from the full text and records links to the source. DAS-Lake maintains lexical and semantic indexes and incorporates new papers in monthly batches.
+2. **Candidate-grounded taxonomy and routing.** The **Query Planner** generates lexical and semantic queries. The **Taxonomy Planner** identifies research directions from the retrieved papers. The **Paper Router** then assigns each paper to the sections it can support. A paper can inform several sections.
+3. **Hierarchical planning and drafting.** The **Paragraph Planner** chooses a concise overview or a detailed discussion. For technical paragraphs, the **Claim Planner** pairs each writing point with supporting papers and evidence. The **Drafter** writes the paragraph, which must pass deterministic checks before it enters the manuscript.
+4. **Scoped review and manuscript finalization.** The **Reviewer** can accept a subsection, edit a paragraph, replan that paragraph or replan the subsection. DAS checks revised passages again and assembles the text, figures, tables, cross-references and bibliography into the final PDF.
 
-[Explore scores](https://zhikaixu24.github.io/projects/DAS/#benchmark) &nbsp; · &nbsp; [Compare manuscripts](https://zhikaixu24.github.io/projects/DAS/#compare)
+## 🌊 DAS-Lake
 
-<details>
-<summary><b>Main comparison</b> · GPT-6.2 Astra</summary>
+The **DAS-Lake** snapshot used in the study contains **1.47 million paper profiles** from arXiv submissions between January 2020 and July 2026. Each profile records bibliographic information, research topics, technical settings, available resources, methods, datasets, findings and limitations. Keyword search retrieves exact terms, while semantic search finds related work that uses different terminology. Source links let the system return to the full text when it needs more evidence.
 
-Among the seven systems evaluated on all 30 topics, DAS scored **4.18/5** overall, followed by Gemini Deep Research at **3.73/5**.
+The **DAS-2M** metadata collection is available on 🤗 [Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M). See [retrieval and indexing](das-method/src/retrieval/README.md#build-an-index) to work with your own collection.
 
-| System | Topics | BSC | TSQ | HDQ | CAvg. | MAR | Overall |
-|:--|--:|--:|--:|--:|--:|--:|--:|
-| Human (reference) | 30 | 4.48 | 4.08 | 4.12 | 4.22 | 4.37 | 4.26 |
-| Codex | 30 | 2.91 | 2.75 | 2.51 | 2.72 | 3.50 | 2.92 |
-| GPT Deep Research | 30 | 4.03 | 3.35 | 3.89 | 3.76 | 3.08 | 3.59 |
-| Gemini Deep Research | 30 | 3.75 | 3.72 | 3.99 | 3.82 | 3.48 | 3.73 |
-| Naive RAG | 30 | 4.17 | 3.30 | 3.53 | 3.67 | 3.55 | 3.64 |
-| LiRA | 30 | 4.12 | 3.63 | 3.88 | 3.88 | 1.72 | 3.34 |
-| InteractiveSurvey | 30 | 3.20 | 3.42 | 3.69 | 3.44 | 2.99 | 3.33 |
-| **DAS** | 30 | **4.26** | **3.98** | **4.23** | **4.16** | **4.25** | **4.18** |
-| AutoSurvey | 21 CS | 4.01 | 2.76 | 3.35 | 3.37 | 1.99 | 3.03 |
-| SurveyForge | 21 CS | 4.18 | 3.58 | 3.69 | 3.82 | 2.25 | 3.43 |
+## 📚 Surveys by DAS
 
-Judges score each criterion from 1 to 5. **CAvg.** is the mean of the 12 content scores. **Overall** is the mean across all 16 criteria. AutoSurvey and SurveyForge cover the 21 computer science topics. Human surveys serve as a reference.
+DAS has released **220 complete survey manuscripts** across ten collections. Select a folder to browse its topics and open individual PDFs, or explore the [interactive survey library](https://zhikaixu24.github.io/projects/DAS/#manuscripts).
 
-- **BSC · Balanced Scholarly Citation Quality** checks whether sources support claims and how citations are distributed.
-- **TSQ · Taxonomic Synthesis Quality** assesses coverage and how clearly the survey distinguishes research directions.
-- **HDQ · Hierarchical Discourse Quality** evaluates how arguments develop within and across sections.
-- **MAR · Manuscript Assembly Reliability** checks references, visuals, layout and completeness.
+<p align="center">
+  <a href="https://zhikaixu24.github.io/projects/DAS/#manuscripts">
+    <img src="assets/das_github_preview.png" width="100%" alt="Representative first pages from ten surveys generated by DAS" />
+  </a>
+</p>
 
-</details>
+<table>
+  <tr>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/1_Foundation%20Model/README.md"><strong>📁 Foundation Model</strong></a><br /><sub>001-020</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/2_Vision%20Foundation%20Model/README.md"><strong>📁 Vision Foundation Model</strong></a><br /><sub>021-045</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/3_Multimodal%20Large%20Models/README.md"><strong>📁 Multimodal Large Models</strong></a><br /><sub>046-075</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/4_Generative%20AI/README.md"><strong>📁 Generative AI / Diffusion / Video Generation</strong></a><br /><sub>076-100</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/5_3D%20Spatial%20Intelligence/README.md"><strong>📁 3D / Spatial Intelligence</strong></a><br /><sub>101-125</sub></td>
+  </tr>
+  <tr>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/6_Embodied%20AI%20Robotics/README.md"><strong>📁 Embodied AI / Robotics</strong></a><br /><sub>126-160</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/7_AI%20Agent%20Reasoning/README.md"><strong>📁 AI Agent / Reasoning</strong></a><br /><sub>161-180</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/8_Data-centric%20AI/README.md"><strong>📁 Data-centric AI</strong></a><br /><sub>181-195</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/9_Emerging%20Cross-disciplinary%20Topics/README.md"><strong>📁 Emerging Cross-disciplinary Topics</strong></a><br /><sub>196-200</sub></td>
+    <td width="20%" align="center" valign="middle"><a href="https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/TOP_Popularity/README.md"><strong>📁 Top 20 High-Potential Topics</strong></a><br /><sub>201-220</sub></td>
+  </tr>
+</table>
 
-<details>
-<summary><b>Qualitative manuscript comparison</b></summary>
+To download all **220 PDFs** (about 2.2 GB) from the project website repository, use a sparse checkout.
 
-Compare how Codex, GPT Deep Research, AutoSurvey, InteractiveSurvey and DAS cite individual claims, organize sections and connect figures to the surrounding discussion.
+```bash
+git clone --depth 1 --filter=blob:none --sparse \
+  https://github.com/ZhikaiXu24/ZhikaiXu24.github.io.git das-surveys
+git -C das-surveys sparse-checkout set projects/DAS/examples/gallery
+```
 
-[![Annotated manuscript pages from five systems](assets/das_exps.webp)](assets/das_exps.webp)
+## 📊 DAS-Bench
 
-</details>
+**DAS-Bench** comprises [30 survey topics](das-eval/src/resources/topics.json), including 21 in computer science and nine in other fields such as biomedicine, materials science and climate science. The [project page](https://zhikaixu24.github.io/projects/DAS/#benchmark) provides the results for three judges. The original benchmark release is available on 🤗 [Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench).
 
-<details>
-<summary><b>Human evaluation and ablations</b></summary>
+[**DAS-Eval**](das-eval/README.md) evaluates each manuscript along four dimensions, each with four criteria scored from 1 to 5.
 
-| Study | Finding |
-|:--|:--|
-| Blind review | Majority votes favored DAS over Gemini Deep Research on 25/30 topics, LiRA on 29/30, Naive RAG on 27/30 and AutoSurvey on 19/21. |
-| Citation audit | Of 120 randomly sampled claims, 116 had support in the cited papers, one lacked support and three contradicted their sources. |
-| Paper profiles | Across 100 papers, full-text profiles captured 60.9% of key facts. Titles and abstracts captured 32.0%. |
-| Revision | Reusing plans reduced repair calls from 196.97 to 120.73 per survey. The share of subsections passing an additional review rose from 81.43% to 86.29%. |
+- **BSC — Balanced Scholarly Citation Quality** measures support for claims, attribution, synthesis across references and citation balance.
+- **TSQ — Taxonomic Synthesis Quality** measures coverage, clarity of boundaries between research directions, global organization and research insights.
+- **HDQ — Hierarchical Discourse Quality** assesses goal alignment, argument progression, technical specificity and synthesis within sections.
+- **MAR — Manuscript Assembly Reliability** checks reference integrity, visual integration, layout quality and completeness.
 
-</details>
+**CAvg.** is the mean of the 12 content scores in BSC, TSQ and HDQ. **Overall** is the mean of all 16 scores. Judges receive anonymized manuscripts and evaluate citations against evidence from the cited papers.
 
-## Releases
+### Main comparison
 
-- **2026-12-20** &nbsp; [DAS-Method](das-method/) and the updated [DAS-Eval](das-eval/) are available with a runnable example.
-- **2026-08-20** &nbsp; [DAS-Bench](https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench) launched on Hugging Face.
-- **2026-08-14** &nbsp; We released [220 survey PDFs](https://github.com/ZhikaiXu24/DAS/tree/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples).
-- **2026-08-08** &nbsp; We released the [DAS-2M metadata collection](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M), DAS-Bench and its evaluation toolkit.
+The primary judge is **GPT-6.2 Astra**. Higher scores are better. Each row averages the topics covered by that system.
 
-## Citation
+| Method | BSC ↑ | TSQ ↑ | HDQ ↑ | CAvg. ↑ | MAR ↑ | Overall ↑ |
+|---|---:|---:|---:|---:|---:|---:|
+| Human | 4.48 | 4.08 | 4.12 | 4.22 | 4.37 | 4.26 |
+| Codex | 2.91 | 2.75 | 2.51 | 2.72 | 3.50 | 2.92 |
+| GPT Deep Research | 4.03 | 3.35 | 3.89 | 3.76 | 3.08 | 3.59 |
+| Gemini Deep Research | 3.75 | 3.72 | 3.99 | 3.82 | 3.48 | 3.73 |
+| Naive RAG | 4.17 | 3.30 | 3.53 | 3.67 | 3.55 | 3.64 |
+| AutoSurvey<sup>†</sup> | 4.01 | 2.76 | 3.35 | 3.37 | 1.99 | 3.03 |
+| SurveyForge<sup>†</sup> | 4.18 | 3.58 | 3.69 | 3.82 | 2.25 | 3.43 |
+| LiRA | 4.12 | 3.63 | 3.88 | 3.88 | 1.72 | 3.34 |
+| InteractiveSurvey | 3.20 | 3.42 | 3.69 | 3.44 | 2.99 | 3.33 |
+| **DAS** | **4.26** | **3.98** | **4.23** | **4.16** | **4.25** | **4.18** |
 
-<details>
-<summary>Cite the <a href="https://arxiv.org/abs/2608.18034">original arXiv preprint</a> · BibTeX</summary>
+<sup>†</sup> AutoSurvey and SurveyForge cover the 21 computer science topics. The other seven systems cover all 30 topics. The Human row reports one published survey per topic as a reference and is excluded from system rankings.
+
+Among systems evaluated on all 30 topics, **DAS ranks first in all four dimensions** and scores **4.18 overall**, followed by Gemini Deep Research at 3.73. The [interactive results](https://zhikaixu24.github.io/projects/DAS/#benchmark) show all 16 criteria for GPT-6.2 Astra, Qwen3.5-397B-A17B-FP8 and Claude Opus 5.5.
+
+### Capability comparison
+
+The table compares the documented capabilities of seven automated survey generation systems. A check mark indicates documented support. A cross means the capability is absent or undocumented.
+
+| System | Corpus | Text | Reuse | Tax. | Route | Plan | Loop | Scope | Retry | Fig. | PDF |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| AutoSurvey | 530K (CS) | × | × | × | × | × | × | × | × | × | × |
+| SurveyForge | 600K+20K (CS) | × | × | × | × | × | × | × | × | × | × |
+| SurveyX | arXiv + online | ✓ | × | ✓ | ✓ | × | × | × | ✓ | × | ✓ |
+| InteractiveSurvey | online + uploads | × | × | ✓ | × | × | × | × | × | × | ✓ |
+| LiRA | provided refs. | × | × | × | × | × | ✓ | × | × | × | × |
+| DeepSurvey | online | ✓ | × | ✓ | ✓ | × | ✓ | × | ✓ | × | × |
+| **DAS** | **1.47M** | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+**Text** and **Reuse** cover structured full-text profiles and their reuse across topics. **Tax.**, **Route** and **Plan** cover taxonomy construction from candidate papers, paper-to-section routing and claim planning. **Loop**, **Scope** and **Retry** cover review, localized replanning and retries after failed checks. **Fig.** denotes figures tailored to the manuscript.
+
+### Qualitative manuscript comparison
+
+The examples below show how **Codex, GPT Deep Research, AutoSurvey, InteractiveSurvey and DAS** handle the same topic. The annotations identify repeated citation groups, unsupported statements, duplicate headings and figures that receive little discussion in the text. The DAS example connects citations to individual claims, uses a taxonomy figure that follows the section structure and groups methods by subsection in its comparison table.
+
+<p align="center">
+  <a href="assets/das_exps.webp">
+    <img src="assets/das_exps.webp" width="100%" alt="Qualitative comparison of generated survey manuscripts" />
+  </a>
+</p>
+
+[Compare full manuscripts side by side](https://zhikaixu24.github.io/projects/DAS/#compare) for any topic shared by DAS and a baseline.
+
+### Additional experimental evidence
+
+| Evidence | Result |
+|---|---|
+| **Core ablations** | Using the same backbone and 300 candidate papers, DAS-Harness raises CAvg. from **3.67 to 4.16** over direct drafting. Replacing full profiles with titles and abstracts lowers CAvg. to 3.84. |
+| **Scoped review and repair** | Reusing valid writing states cuts repair calls by **38.7%**. Full DAS achieves an **86.29% review pass rate** and uses 0.79 million tokens per survey in the review loop. |
+| **Human evaluation** | In blind comparisons, DAS won the majority vote in **100 of 111 cases (90.1%)**. It won 25/30 against Gemini Deep Research, 29/30 against LiRA, 27/30 against Naive RAG and 19/21 against AutoSurvey. |
+| **Citation audit** | Reviewers checked four claims per survey. The cited sources supported **116 of 120 claims (96.7%)**, left one unsupported and contradicted three. |
+
+## 🔨 Installation
+
+Follow the [two steps above](#generate-the-example-pdf) for generation. The example uses 300 preselected papers on tool learning and function calling for LLM agents. It runs without a local GPU. Use an OpenAI-compatible text model with long-context streaming and an image service that supports `/images/generations`. Run `das --check` to check your setup offline. Generation and evaluation may incur API charges.
+
+[Method setup](das-method/README.md) · [Custom paper collections](das-method/src/retrieval/README.md#use-your-own-papers) · [Resume a run](das-method/src/retrieval/README.md#resume-or-troubleshoot)
+
+**Evaluation runs separately.** From the repository root, install [DAS-Eval](das-eval/README.md) and use a vision-capable judge for PDF review.
+
+```bash
+python -m pip install ./das-eval
+cp -n .env.example .env
+```
+
+To evaluate the example survey on topic `001`, replace `demo_ID` with the run directory printed by `das`.
+
+```bash
+das-eval tsq-hdq --topic-id 001 --pdf runs/demo_ID/survey.pdf
+das-eval mar --topic-id 001 --pdf runs/demo_ID/survey.pdf
+```
+
+[BSC citation evaluation](das-eval/README.md#bsc-citation-evaluation) also requires the survey Markdown, a bibliography map, paper metadata and source texts. Verify claims and references before submission.
+
+<a name="citation"></a>
+
+## ✒️ Citation
+
+If you use DAS, DAS-2M or DAS-Bench in your research, please cite the [original arXiv preprint](https://arxiv.org/abs/2608.18034).
 
 ```bibtex
 @article{xu2026deepacademicsurvey,
@@ -217,10 +250,16 @@ Compare how Codex, GPT Deep Research, AutoSurvey, InteractiveSurvey and DAS cite
 }
 ```
 
-</details>
+## 📄 License
 
-The code and documentation use the [Apache License 2.0](LICENSE). [DAS-2M](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M) has separate terms.
+The code and documentation in this repository are released under the [Apache License 2.0](LICENSE). DAS-2M is distributed separately and is subject to the terms published on its Hugging Face dataset page.
 
 ## ✉️ Contact
 
-[zhikai.xu24@zju.edu.cn](mailto:zhikai.xu24@zju.edu.cn) &nbsp; · &nbsp; [186368@zju.edu.cn](mailto:186368@zju.edu.cn)
+```text
+zhikai.xu24@zju.edu.cn
+```
+
+```text
+186368@zju.edu.cn
+```
