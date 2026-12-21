@@ -243,12 +243,11 @@ If you use DAS, DAS-Lake or DAS-Bench in your research, please cite the [origina
 
 ```bibtex
 @article{xu2026deepacademicsurvey,
-  title   = {Deep Academic Survey: Stateful Agentic Closed-Loop Paradigm
-             for Academic Survey Automation},
-  author  = {Xu, Zhikai and Xue, Zhucun and Hu, Teng and
-             Wang, Yabiao and Liu, Yong and Zhang, Jiangning},
+  title   = {Deep Academic Survey: Stateful Agentic Orchestration over an Evolving Scholarly Metadata Lake},
+  author  = {Xu, Zhikai and Xue, Zhucun and Hu, Teng and Wang, Yabiao and Liu, Yong and Zhang, Jiangning},
   journal = {arXiv preprint arXiv:2608.18034},
-  year    = {2026}
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2608.18034}
 }
 ```
 
