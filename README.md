@@ -82,7 +82,7 @@ The study snapshot covers arXiv submissions from January 2020 through July 2026.
 
 To identify research directions, the taxonomy planner reads a compact view of each candidate paper. The claim planner reads full profiles for the papers assigned to a paragraph and can consult the source for a missing technical detail.
 
-[Paper metadata on Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M) · [Build an index](das-method/src/retrieval/README.md#build-an-index)
+[Paper metadata on Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-Lake) · [Build an index](das-method/src/retrieval/README.md#build-an-index)
 
 ### DAS-Harness
 
@@ -123,16 +123,16 @@ To identify research directions, the taxonomy planner reads a compact view of ea
 
 | Survey IDs | Collection |
 |:---|:---|
-| 001–020 | [Foundation models](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/1_Foundation%20Model/README.md) |
-| 021–045 | [Vision foundation models](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/2_Vision%20Foundation%20Model/README.md) |
-| 046–075 | [Multimodal large models](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/3_Multimodal%20Large%20Models/README.md) |
-| 076–100 | [Generative AI, diffusion and video](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/4_Generative%20AI/README.md) |
-| 101–125 | [3D and spatial intelligence](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/5_3D%20Spatial%20Intelligence/README.md) |
-| 126–160 | [Embodied AI and robotics](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/6_Embodied%20AI%20Robotics/README.md) |
-| 161–180 | [AI agents and reasoning](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/7_AI%20Agent%20Reasoning/README.md) |
-| 181–195 | [Data-centric AI](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/8_Data-centric%20AI/README.md) |
-| 196–200 | [Emerging interdisciplinary topics](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/9_Emerging%20Cross-disciplinary%20Topics/README.md) |
-| 201–220 | [Top 20 high-potential topics](https://github.com/ZhikaiXu24/DAS/blob/cd7c4c0d429bd3fedf3760c819c287e98c280580/examples/TOP_Popularity/README.md) |
+| 001–020 | [Foundation models](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/1_Foundation%20Model) |
+| 021–045 | [Vision foundation models](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/2_Vision%20Foundation%20Model) |
+| 046–075 | [Multimodal large models](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/3_Multimodal%20Large%20Models) |
+| 076–100 | [Generative AI, diffusion and video](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/4_Generative%20AI) |
+| 101–125 | [3D and spatial intelligence](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/5_3D%20Spatial%20Intelligence) |
+| 126–160 | [Embodied AI and robotics](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/6_Embodied%20AI%20Robotics) |
+| 161–180 | [AI agents and reasoning](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/7_AI%20Agent%20Reasoning) |
+| 181–195 | [Data-centric AI](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/8_Data-centric%20AI) |
+| 196–200 | [Emerging interdisciplinary topics](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/9_Emerging%20Cross-disciplinary%20Topics) |
+| 201–220 | [Top 20 high-potential topics](https://github.com/ZhikaiXu24/ZhikaiXu24.github.io/tree/main/projects/DAS/examples/gallery/TOP_Popularity) |
 
 Use a sparse checkout to download the PDFs from the project website repository (about 2.2 GB).
 
@@ -253,7 +253,7 @@ If you use DAS, DAS-Lake or DAS-Bench in your research, please cite the [origina
 
 ## License and contact
 
-The code and documentation use the [Apache License 2.0](LICENSE). The [paper metadata](https://huggingface.co/datasets/ZhikaiXu24/DAS-2M) has separate terms on Hugging Face.
+The code and documentation use the [Apache License 2.0](LICENSE). The [paper metadata](https://huggingface.co/datasets/ZhikaiXu24/DAS-Lake) has separate terms on Hugging Face.
 
 ### Contact the authors
 
