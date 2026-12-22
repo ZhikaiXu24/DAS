@@ -9,10 +9,11 @@
 
 <sup>1</sup>Zhejiang&nbsp;University &ensp; <sup>2</sup>Shanghai&nbsp;Jiao&nbsp;Tong&nbsp;University &ensp; <sup>&#9993;&#65038;</sup>&nbsp;Corresponding&nbsp;author
 
-<a href="https://zhikaixu24.github.io/projects/DAS/"><img width="158" src="assets/links/project.svg" alt="Website" /></a>&nbsp;<a href="https://arxiv.org/abs/2608.18034"><img width="158" src="assets/links/paper.svg" alt="arXiv" /></a>
-<a href="https://zhikaixu24.github.io/projects/DAS/#manuscripts"><img width="158" src="assets/links/surveys.svg" alt="220 surveys" /></a>&nbsp;<a href="https://zhikaixu24.github.io/projects/DAS/#benchmark"><img width="158" src="assets/links/das-bench.svg" alt="DAS-Bench" /></a>
+**English** &nbsp;·&nbsp; [简体中文](README_zh-CN.md)
 
-[Highlights](#highlights) · [Method](#how-das-writes-a-survey) · [Results](#das-bench) · [Citation](#citation)
+<a href="https://zhikaixu24.github.io/projects/DAS/" title="Website"><img width="136" src="assets/links/project.svg" alt="Website" /></a>&nbsp;<a href="https://arxiv.org/abs/2608.18034" title="arXiv"><img width="136" src="assets/links/paper.svg" alt="arXiv" /></a> <a href="https://zhikaixu24.github.io/projects/DAS/#manuscripts" title="220 surveys"><img width="136" src="assets/links/surveys.svg" alt="220 surveys" /></a> <a href="https://huggingface.co/datasets/ZhikaiXu24/DAS-Lake" title="DAS-Lake on Hugging Face"><img width="136" src="assets/links/das-lake.svg" alt="DAS-Lake on Hugging Face" /></a>&nbsp;<a href="https://huggingface.co/datasets/ZhikaiXu24/DAS-Bench" title="DAS-Bench on Hugging Face"><img width="136" src="assets/links/das-bench.svg" alt="DAS-Bench on Hugging Face" /></a>
+
+[Quick&nbsp;start](#generate-the-example-pdf) · [Your&nbsp;topic](#use-your-own-topic) · [Highlights](#highlights) · [Method](#how-das-writes-a-survey) · [Surveys](#220-surveys-by-das) · [Results](#das-bench) · [Citation](#citation)
 
 </div>
 
@@ -24,37 +25,168 @@
   </picture>
 </p>
 
-DAS turns a collection of papers into a **publication-oriented academic survey**. It plans the argument, pairs claims with citations and compiles the text, figures and tables into a PDF.
+DAS turns a collection of papers into a **publication-oriented academic survey** with citations, figures, tables and a compiled PDF.
+
+Try the [300-paper example](das-method/src/resources/demo.json) on *Tool Learning and Function Calling for LLM Agents*. It runs without a local GPU or search index. Have a different question in mind? [Start with your own topic](#use-your-own-topic).
+
+### Run with Codex · Recommended
+
+Copy this prompt into Codex. Enter your text and image API keys in the local `.env` file and keep them out of chat. Generating the survey may incur API charges.
+
+```text
+Clone or reuse this repository
+https://github.com/ZhikaiXu24/DAS
+Install ./das-method in a Python 3.10+
+virtual environment. Set up latexmk,
+pdflatex and bibtex.
+
+Create .env from .env.example only
+if missing. Ask me to fill in the base
+URL, model and key in .env for two
+OpenAI-compatible APIs: long-context
+streaming text and image generation.
+Never print or commit keys. Leave
+the source code unchanged.
+
+Run das --check and fix setup errors.
+Once it passes, run das on the bundled
+300 papers. Verify the PDF and report
+its absolute path.
+```
+
+<details>
+<summary><strong>Set up manually · Clone, configure and run</strong></summary>
+
+Use macOS, Linux or WSL with Python 3.10+ and a TeX distribution that provides `latexmk`, `pdflatex` and `bibtex`.
 
 <img src="assets/steps/1.svg" width="21" alt="1" /> &nbsp;**Install [DAS-Method](das-method/README.md)**
 
-Use Python 3.10+ and a TeX installation with `latexmk`, `pdflatex` and `bibtex`.
-
 ```bash
-git clone \
-  https://github.com/ZhikaiXu24/DAS.git
+git clone https://github.com/ZhikaiXu24/DAS.git
 cd DAS
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install ./das-method
 cp -n .env.example .env
 ```
 
-<img src="assets/steps/2.svg" width="21" alt="2" /> &nbsp;**Connect the text and image APIs**
+<img src="assets/steps/2.svg" width="21" alt="2" /> &nbsp;**Connect both APIs and generate the PDF**
 
-In [`.env`](.env.example), set the base URL, model name and API key for each OpenAI-compatible service. Use `SURVEY_LLM_*` for a long-context text model with streaming and `SURVEY_T2I_*` for an image model that supports `/images/generations`.
+Edit [the six settings](.env.example) in `.env` at the repository root. Replace the example values with your provider's details. Include the version prefix in each base URL and omit the request path.
 
-Check the setup offline with `das --check`. Then run the example. API charges may apply.
+```dotenv
+SURVEY_LLM_BASE_URL=https://api.openai.com/v1
+SURVEY_LLM_MODEL_NAME=<text-model>
+SURVEY_LLM_API_KEY=<text-key>
+
+SURVEY_T2I_BASE_URL=https://api.openai.com/v1
+SURVEY_T2I_MODEL_NAME=<image-model>
+SURVEY_T2I_API_KEY=<image-key>
+```
+
+The text model must support streaming at `/chat/completions` and a long context. The first outline request contains about 398,000 characters. The image service must support `/images/generations`.
+
+From the repository root, check the local setup offline. If the check passes, `das` starts generation.
 
 ```bash
-das
+das --check && das
 ```
+
+</details>
+
+**Output** &nbsp; `runs/<run-id>/survey.pdf` &nbsp; · &nbsp; [Sample PDF](https://zhikaixu24.github.io/projects/DAS/examples/benchmark/pdfs/DAS/001.pdf) &nbsp; · &nbsp; [Resume a run](das-method/src/retrieval/README.md#resume-or-troubleshoot)
 
 *Three letters. The bibliography is a little longer.*
 
-The example uses [300 papers](das-method/src/resources/demo.json) on tool learning and function calling for LLM agents. It runs without a local GPU or search index.
+## Use your own topic
 
-**Output** &nbsp; `runs/<run-id>/survey.pdf` &nbsp; · &nbsp; [Sample&nbsp;PDF](https://zhikaixu24.github.io/projects/DAS/examples/benchmark/pdfs/DAS/001.pdf)
+**Already have the papers?** Put your question and ranked paper profiles in [`papers.json`](das-method/src/retrieval/README.md#use-your-own-papers). Run `das --check --input papers.json` followed by `das --input papers.json`. This skips retrieval.
 
-[Use your own papers](das-method/src/retrieval/README.md#use-your-own-papers) · [Search a local index](das-method/src/retrieval/README.md#retrieve-from-an-existing-corpus) · [Resume a run](das-method/src/retrieval/README.md#resume-or-troubleshoot)
+**Want DAS to find the papers?** Start with [DAS-Lake on Hugging Face](https://huggingface.co/datasets/ZhikaiXu24/DAS-Lake). It contains **1.47 million arXiv paper profiles**. Build a local LanceDB index once and reuse it across topics. If you [already have an index](das-method/src/retrieval/README.md#retrieve-from-an-existing-corpus), use the same embedding model for queries.
+
+<details>
+<summary><strong>Set up topic retrieval with Codex</strong></summary>
+
+```text
+Set up topic retrieval for https://github.com/ZhikaiXu24/DAS.
+Follow the README to set up DAS and both APIs locally. Ask for my
+topic and date range. Check hardware, disk and existing indexes.
+Reuse compatible resources.
+
+If needed, download the relevant monthly metadata shards from
+https://huggingface.co/datasets/ZhikaiXu24/DAS-Lake and convert
+them to one JSON per paper. Build and test a local LanceDB index
+with matching document and query embeddings. Report its coverage.
+
+Keep keys in .env. Never print or commit them or edit source code.
+Run das --check --topic with my topic, then das --topic with the
+same topic. Verify the PDF and return its full path.
+```
+
+</details>
+
+<details>
+<summary><strong>Set up DAS-Lake manually · A one-month example</strong></summary>
+
+Complete the manual setup above through API configuration. You can skip the example run. The index builder needs vLLM and a compatible accelerator. Install the `zstd` command-line tool. Run the following commands from the repository root with your virtual environment active.
+
+**1. Download a sample.** This example searches **January 2025 only**. The download contains structured profiles. You compute embeddings locally.
+
+```bash
+python -m pip install './das-method[retrieval,index]' huggingface_hub
+hf download ZhikaiXu24/DAS-Lake metadata/2025/metadata_2025-01.jsonl.zst \
+  --repo-type dataset --local-dir data/lake
+hf download Qwen/Qwen3-Embedding-0.6B --local-dir models/Qwen3-Embedding-0.6B
+```
+
+**2. Prepare the profiles.** The [index builder](das-method/src/retrieval/build_db.py) reads one JSON file per paper. This example skips records without a title and preserves existing files. Keep these files in place after indexing. Full-text evidence lookup also needs the corresponding parsed papers and local `basic_info.file_path` values.
+
+```bash
+python - <<'PY'
+import json, re, subprocess
+from pathlib import Path
+
+month = "2025-01"
+year = month[:4]
+shard = Path(f"data/lake/metadata/{year}/metadata_{month}.jsonl.zst")
+dest = Path("data/metadata") / year / month
+dest.mkdir(parents=True, exist_ok=True)
+with subprocess.Popen(["zstd", "-dc", shard], stdout=subprocess.PIPE) as stream:
+    for line in stream.stdout:
+        paper = json.loads(line)
+        if not (paper["basic_info"].get("title") or "").strip():
+            continue
+        pid = paper["arxiv_id"]
+        if not re.fullmatch(r"\d{4}\.\d{4,5}(?:v\d+)?", pid):
+            raise ValueError(pid)
+        paper["basic_info"]["arxiv_id"] = pid
+        target = dest / f"{pid}_processed.json"
+        if not target.exists():
+            target.write_text(json.dumps(paper, ensure_ascii=False), encoding="utf-8")
+    if stream.wait():
+        raise SystemExit("Check the downloaded shard.")
+PY
+```
+
+**3. Build and test the index.** Inspect the text and vector search results from `check_db`. The `das --check` command alone does not query the database.
+
+```bash
+python -m das_method.retrieval.build_db --year 2025 --months 01 \
+  --model-path models/Qwen3-Embedding-0.6B --mode append
+export SURVEY_LANCEDB_TABLE_NAMES=meta_all_2025
+python -m das_method.retrieval.check_db --table "$SURVEY_LANCEDB_TABLE_NAMES"
+```
+
+Keep the same shell open for the command below. Set `SURVEY_LANCEDB_TABLE_NAMES=meta_all_2025` in `.env` to reuse this table in new sessions. For broader coverage, repeat the conversion for the relevant months and follow the [multi-year indexing guide](das-method/src/retrieval/README.md#build-an-index).
+
+</details>
+
+Once your index and APIs are ready, replace the example topic with your own.
+
+```bash
+das --check --topic "Reasoning in Large Language Models" &&
+das --topic "Reasoning in Large Language Models"
+```
 
 ## Highlights
 
