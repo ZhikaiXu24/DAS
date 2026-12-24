@@ -8,6 +8,7 @@ import json
 from tqdm import tqdm
 import requests
 import urllib.error
+from datetime import date
 from das_method.config import GLOBAL_OUTPUT_DIR
 from das_method.tools import (
     load_metadata_json_by_pid,
@@ -295,9 +296,12 @@ def looks_like_conference(name, pub_types):
         return True
 
     return any(k in text for k in conference_keywords)
+
+
 def get_local_metadata_fallback(arxiv_id):
     """
-    Level 3 fallback: read metadata through the shared tools.py entry point.
+    Level 3 emits an arXiv preprint. Generic publication dates may refer
+    to a conference or journal, so only a v1 date can override the ID year.
     """
     title = f"Unknown Title for {arxiv_id}"
     author_str = "Unknown Author"
@@ -312,17 +316,19 @@ def get_local_metadata_fallback(arxiv_id):
         if not basic_info:
             basic_info = data
 
+        submitted = basic_info.get("arxiv_v1_date")
+        if isinstance(submitted, str):
+            try:
+                year = str(date.fromisoformat(submitted).year)
+            except ValueError:
+                pass  # Keep the ID year for malformed dates in supplied records.
+
         if basic_info.get("title"):
             title = clean_bib_field(basic_info.get("title"))
 
         authors_list = basic_info.get("authors", [])
         if authors_list:
             author_str = clean_bib_field(" and ".join([str(a) for a in authors_list]))
-
-        if basic_info.get("publication_year"):
-            year = str(basic_info.get("publication_year"))
-        elif basic_info.get("publication_date"):
-            year = str(basic_info.get("publication_date"))[:4]
 
     except Exception:
         pass

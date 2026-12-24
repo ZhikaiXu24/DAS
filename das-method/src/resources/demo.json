@@ -3,6 +3,7 @@
   "candidate_count": 300,
   "source": "provided_candidate_set",
   "ranking": "precomputed_relevance_order",
+  "date_source": "arXiv API Atom published (v1, UTC). publication_year and publication_date use the year and month of arxiv_v1_date.",
   "papers": [
     {
       "rank": 1,
@@ -20,7 +21,8 @@
             "Shuai Xu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-21",
           "file_path": "",
           "arxiv_id": "2508.15214"
         },
@@ -102,6 +104,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-09",
           "file_path": "",
           "arxiv_id": "2501.05255"
         },
@@ -182,7 +185,8 @@
             "Shuchang Tao"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-28",
           "file_path": "",
           "arxiv_id": "2506.00042"
         },
@@ -266,7 +270,8 @@
             "Jordan D. West"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-16",
           "file_path": "",
           "arxiv_id": "2510.14453"
         },
@@ -349,6 +354,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-01",
+          "arxiv_v1_date": "2024-01-14",
           "file_path": "",
           "arxiv_id": "2401.07324"
         },
@@ -429,6 +435,7 @@
           ],
           "publication_year": 2023,
           "publication_date": "2023-05",
+          "arxiv_v1_date": "2023-05-24",
           "file_path": "",
           "arxiv_id": "2305.15334"
         },
@@ -510,6 +517,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-01",
+          "arxiv_v1_date": "2024-01-11",
           "file_path": "",
           "arxiv_id": "2401.06201"
         },
@@ -589,6 +597,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-22",
           "file_path": "",
           "arxiv_id": "2509.18420"
         },
@@ -668,6 +677,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-26",
           "file_path": "",
           "arxiv_id": "2505.20192"
         },
@@ -750,7 +760,8 @@
             "Kastan V. Day"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-11",
+          "publication_date": "2023-12",
+          "arxiv_v1_date": "2023-12-12",
           "file_path": "",
           "arxiv_id": "2312.07711"
         },
@@ -829,8 +840,9 @@
             "Gongming Zhao",
             "Hongli Xu"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-03",
+          "arxiv_v1_date": "2026-03-20",
           "file_path": "",
           "arxiv_id": "2603.19896"
         },
@@ -909,7 +921,8 @@
             "Yining Ye"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-10",
+          "publication_date": "2023-07",
+          "arxiv_v1_date": "2023-07-31",
           "file_path": "",
           "arxiv_id": "2307.16789"
         },
@@ -990,8 +1003,9 @@
             "Baolin Peng",
             "Wenlin Yao"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-03",
           "file_path": "",
           "arxiv_id": "2604.03465"
         },
@@ -1073,7 +1087,8 @@
             "Ponnurangam Kumaraguru"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-27",
           "file_path": "",
           "arxiv_id": "2504.19277"
         },
@@ -1153,7 +1168,8 @@
             "Kaizhi Qian"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-18",
           "file_path": "",
           "arxiv_id": "2503.14432"
         },
@@ -1233,7 +1249,8 @@
             "Qinbin Li"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_date": "2025-11",
+          "arxiv_v1_date": "2025-11-18",
           "file_path": "",
           "arxiv_id": "2511.14650"
         },
@@ -1316,7 +1333,8 @@
             "Mike Ross"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-16",
           "file_path": "",
           "arxiv_id": "2402.10466"
         },
@@ -1400,8 +1418,9 @@
             "Kaiwen Dong",
             "Xiang Gao"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-02",
+          "arxiv_v1_date": "2026-02-23",
           "file_path": "",
           "arxiv_id": "2602.20426"
         },
@@ -1483,7 +1502,8 @@
             "Mingyuan Ma"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-03",
+          "publication_date": "2024-04",
+          "arxiv_v1_date": "2024-04-02",
           "file_path": "",
           "arxiv_id": "2404.01549"
         },
@@ -1563,7 +1583,8 @@
             "Maolin Ran"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-27",
           "file_path": "",
           "arxiv_id": "2509.23206"
         },
@@ -1643,8 +1664,9 @@
             "Antonios Liapis",
             "Georgios N. Yannakakis"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_year": 2025,
+          "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-21",
           "file_path": "",
           "arxiv_id": "2501.12423"
         },
@@ -1724,7 +1746,8 @@
             "Jiale Liu"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-17",
           "file_path": "",
           "arxiv_id": "2402.11359"
         },
@@ -1807,7 +1830,8 @@
             "Kinjal Basu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-30",
           "file_path": "",
           "arxiv_id": "2505.10570"
         },
@@ -1888,8 +1912,9 @@
             "Rong Hou",
             null
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-11",
           "file_path": "",
           "arxiv_id": "2605.10555"
         },
@@ -1969,8 +1994,9 @@
             "M. Anwar Hossain",
             "Salimur Choudhury"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-11",
           "file_path": "",
           "arxiv_id": "2601.06937"
         },
@@ -2036,7 +2062,8 @@
             "Ning Cheng"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-12",
+          "publication_date": "2023-09",
+          "arxiv_v1_date": "2023-09-23",
           "file_path": "",
           "arxiv_id": "2309.14365"
         },
@@ -2121,7 +2148,8 @@
             "Qiuying Peng"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-09",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-06",
           "file_path": "",
           "arxiv_id": "2410.04587"
         },
@@ -2203,8 +2231,9 @@
             "Jianfeng Lin",
             "Jiawei Zhang"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_year": 2023,
+          "publication_date": "2023-11",
+          "arxiv_v1_date": "2023-11-21",
           "file_path": "",
           "arxiv_id": "2311.13053"
         },
@@ -2283,7 +2312,8 @@
             "Shengtao He"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-07",
+          "arxiv_v1_date": "2024-07-06",
           "file_path": "",
           "arxiv_id": "2407.04997"
         },
@@ -2361,8 +2391,9 @@
             "Yujun Sun",
             "Jia Ding"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-14",
           "file_path": "",
           "arxiv_id": "2604.12387"
         },
@@ -2443,7 +2474,8 @@
             "Jungkoo Kang"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-12",
           "file_path": "",
           "arxiv_id": "2506.11266"
         },
@@ -2524,6 +2556,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-27",
           "file_path": "",
           "arxiv_id": "2407.00121"
         },
@@ -2611,6 +2644,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-07",
           "file_path": "",
           "arxiv_id": "2604.05387"
         },
@@ -2694,7 +2728,8 @@
             "Xiang Zhang"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-15",
           "file_path": "",
           "arxiv_id": "2410.11805"
         },
@@ -2772,8 +2807,9 @@
             "Laxmipriya Ganesh Iyer",
             null
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-06",
+          "arxiv_v1_date": "2026-06-04",
           "file_path": "",
           "arxiv_id": "2606.06284"
         },
@@ -2851,7 +2887,8 @@
             "Xinzhe Li"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-09",
           "file_path": "",
           "arxiv_id": "2406.05804"
         },
@@ -2917,6 +2954,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-03",
+          "arxiv_v1_date": "2024-03-18",
           "file_path": "",
           "arxiv_id": "2403.15452"
         },
@@ -3000,7 +3038,8 @@
             "Xiaochi Wei"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-28",
           "file_path": "",
           "arxiv_id": "2405.17935"
         },
@@ -3084,7 +3123,8 @@
             "Shihe Wang"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-30",
           "file_path": "",
           "arxiv_id": "2412.00402"
         },
@@ -3162,8 +3202,9 @@
             "Zuoyu Zhang",
             "Yancheng Zhu"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-21",
           "file_path": "",
           "arxiv_id": "2603.05515"
         },
@@ -3244,8 +3285,9 @@
             "Ritwik Chaudhuri",
             "Neelamadhav Gantayat"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-22",
           "file_path": "",
           "arxiv_id": "2504.15546"
         },
@@ -3328,8 +3370,9 @@
             "Yani Guo",
             "Churong Liang"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-10",
           "file_path": "",
           "arxiv_id": "2510.17843"
         },
@@ -3407,7 +3450,8 @@
             "Zhuocheng Shen"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-09",
+          "arxiv_v1_date": "2024-09-24",
           "file_path": "",
           "arxiv_id": "2409.18807"
         },
@@ -3482,7 +3526,8 @@
             "Mario G. C. A. Cimino"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-24",
           "file_path": "",
           "arxiv_id": "2410.18890"
         },
@@ -3561,7 +3606,8 @@
             "Cheonsu Jeong"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-05",
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-02",
           "file_path": "",
           "arxiv_id": "2506.01804"
         },
@@ -3639,8 +3685,9 @@
             "Yuanyuan Shi",
             "Xin Peng"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-16",
           "file_path": "",
           "arxiv_id": "2510.14703"
         },
@@ -3722,6 +3769,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-07",
+          "arxiv_v1_date": "2024-07-31",
           "file_path": "",
           "arxiv_id": "2407.21778"
         },
@@ -3802,8 +3850,9 @@
             "Zhengyin Du",
             "Xuesong Yao"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-05",
           "file_path": "",
           "arxiv_id": "2501.02506"
         },
@@ -3884,7 +3933,8 @@
             "Bo Li"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-10",
+          "publication_date": "2023-05",
+          "arxiv_v1_date": "2023-05-25",
           "file_path": "",
           "arxiv_id": "2305.16504"
         },
@@ -3965,7 +4015,8 @@
             "Xinyan Ma"
           ],
           "publication_year": 2026,
-          "publication_date": "2026-01",
+          "publication_date": "2026-03",
+          "arxiv_v1_date": "2026-03-24",
           "file_path": "",
           "arxiv_id": "2603.22862"
         },
@@ -4051,8 +4102,9 @@
             "Xinghao Chen",
             "Yifan Ge"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-13",
           "file_path": "",
           "arxiv_id": "2604.11557"
         },
@@ -4139,7 +4191,8 @@
             "Henny Sluyter-Gäthje"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-07",
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-19",
           "file_path": "",
           "arxiv_id": "2508.13774"
         },
@@ -4222,8 +4275,9 @@
             "Xinyu Ren",
             "Junliang Yu"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-12",
           "file_path": "",
           "arxiv_id": "2605.11706"
         },
@@ -4304,8 +4358,9 @@
             "Sijia Cui",
             "Shuai Xu"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-13",
           "file_path": "",
           "arxiv_id": "2505.08402"
         },
@@ -4384,7 +4439,8 @@
             "Ioannis Tzachristas"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-12",
+          "arxiv_v1_date": "2024-12-17",
           "file_path": "",
           "arxiv_id": "2412.13233"
         },
@@ -4462,8 +4518,9 @@
           "authors": [
             "Miriam Horovicz"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-12",
+          "arxiv_v1_date": "2025-12-14",
           "file_path": "",
           "arxiv_id": "2512.12597"
         },
@@ -4543,7 +4600,8 @@
             "Chunwei Wang"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-28",
           "file_path": "",
           "arxiv_id": "2402.18157"
         },
@@ -4622,8 +4680,9 @@
             "Lukas Aichberger",
             "Michael Kirchhof"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-24",
           "file_path": "",
           "arxiv_id": "2604.22985"
         },
@@ -4703,7 +4762,8 @@
             "Zhiyuan Li"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-04",
+          "arxiv_v1_date": "2024-04-02",
           "file_path": "",
           "arxiv_id": "2404.01744"
         },
@@ -4786,8 +4846,9 @@
             "Zitong Yao",
             "Yuhong Nan"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-03",
+          "arxiv_v1_date": "2026-03-13",
           "file_path": "",
           "arxiv_id": "2603.12614"
         },
@@ -4867,7 +4928,8 @@
             "Tianpeng Li"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-16",
           "file_path": "",
           "arxiv_id": "2410.12952"
         },
@@ -4947,7 +5009,8 @@
             "Seunghyun Yoon"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-08",
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-04",
           "file_path": "",
           "arxiv_id": "2411.01747"
         },
@@ -5031,7 +5094,8 @@
             "Kiran Kate"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_date": "2024-09",
+          "arxiv_v1_date": "2024-09-04",
           "file_path": "",
           "arxiv_id": "2409.03797"
         },
@@ -5112,8 +5176,9 @@
             "Youwei Huang",
             "Bo Yuan"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-07",
           "file_path": "",
           "arxiv_id": "2508.05298"
         },
@@ -5195,6 +5260,7 @@
           ],
           "publication_year": 2023,
           "publication_date": "2023-02",
+          "arxiv_v1_date": "2023-02-09",
           "file_path": "",
           "arxiv_id": "2302.04761"
         },
@@ -5284,7 +5350,8 @@
             "Evgeniia Fedotova"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-04",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-18",
           "file_path": "",
           "arxiv_id": "2402.11635"
         },
@@ -5348,7 +5415,8 @@
             "Xiaojing Liao"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-03",
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-04",
           "file_path": "",
           "arxiv_id": "2504.03111"
         },
@@ -5432,7 +5500,8 @@
             "Jianping He"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-07",
+          "arxiv_v1_date": "2024-07-25",
           "file_path": "",
           "arxiv_id": "2407.17915"
         },
@@ -5511,6 +5580,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-02",
+          "arxiv_v1_date": "2026-02-15",
           "file_path": "",
           "arxiv_id": "2602.14295"
         },
@@ -5590,8 +5660,9 @@
             "Prajwal Singhania",
             "Charles Jekel"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-11",
+          "publication_year": 2025,
+          "publication_date": "2025-12",
+          "arxiv_v1_date": "2025-12-17",
           "file_path": "",
           "arxiv_id": "2512.15834"
         },
@@ -5670,8 +5741,9 @@
             "Faheem Nizar",
             "Anmol Gulati"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-11",
+          "arxiv_v1_date": "2025-11-03",
           "file_path": "",
           "arxiv_id": "2511.01854"
         },
@@ -5749,8 +5821,9 @@
             "Fabio Cortés Rodríguez",
             "Luciano Abriata"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-03",
+          "arxiv_v1_date": "2026-03-03",
           "file_path": "",
           "arxiv_id": "2603.02901"
         },
@@ -5827,6 +5900,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-02",
           "file_path": "",
           "arxiv_id": "2604.02155"
         },
@@ -5904,8 +5978,9 @@
             "Xiao Peng",
             "Jinping Ou"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-26",
           "file_path": "",
           "arxiv_id": "2601.18282"
         },
@@ -5984,8 +6059,9 @@
             "Liam Dugan",
             "Alyssa Hwang"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2023,
+          "publication_date": "2023-09",
+          "arxiv_v1_date": "2023-09-11",
           "file_path": "",
           "arxiv_id": "2309.05542"
         },
@@ -6049,7 +6125,8 @@
             "Haoyi Xiong"
           ],
           "publication_year": 2026,
-          "publication_date": "2026-08",
+          "publication_date": "2026-02",
+          "arxiv_v1_date": "2026-02-14",
           "file_path": "",
           "arxiv_id": "2602.13665"
         },
@@ -6130,8 +6207,9 @@
             "Zhaoyue Yuan",
             "Zhenduo Zhang"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-04",
           "file_path": "",
           "arxiv_id": "2503.02301"
         },
@@ -6211,7 +6289,8 @@
             "Fjona Parllaku"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-05",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-22",
           "file_path": "",
           "arxiv_id": "2510.20036"
         },
@@ -6293,7 +6372,8 @@
             "Benjamin Van Durme"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-07",
+          "arxiv_v1_date": "2024-07-10",
           "file_path": "",
           "arxiv_id": "2407.07778"
         },
@@ -6371,7 +6451,8 @@
             "Huaqing Xie"
           ],
           "publication_year": 2026,
-          "publication_date": "2026-01",
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-21",
           "file_path": "",
           "arxiv_id": "2604.19837"
         },
@@ -6454,7 +6535,8 @@
             "Kinjal Basu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-15",
           "file_path": "",
           "arxiv_id": "2509.11963"
         },
@@ -6541,7 +6623,8 @@
             "Jialin Yu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-02",
           "file_path": "",
           "arxiv_id": "2510.02554"
         },
@@ -6622,7 +6705,8 @@
             "Bowen Yu"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-10",
+          "publication_date": "2023-04",
+          "arxiv_v1_date": "2023-04-14",
           "file_path": "",
           "arxiv_id": "2304.08244"
         },
@@ -6702,7 +6786,8 @@
             "Pouya Pezeshkpour"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-30",
           "file_path": "",
           "arxiv_id": "2509.26553"
         },
@@ -6780,7 +6865,8 @@
             "Yong Dai"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-26",
           "file_path": "",
           "arxiv_id": "2402.16696"
         },
@@ -6862,7 +6948,8 @@
             "Yuhang Yao"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-07",
           "file_path": "",
           "arxiv_id": "2411.05209"
         },
@@ -6948,8 +7035,9 @@
             "Zhengxiao Du",
             "Xiaohan Zhang"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-17",
           "file_path": "",
           "arxiv_id": "2501.10132"
         },
@@ -7027,8 +7115,9 @@
             "Max Pascher",
             "Jens Gerken"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2023,
+          "publication_date": "2023-12",
+          "arxiv_v1_date": "2023-12-12",
           "file_path": "",
           "arxiv_id": "2312.07214"
         },
@@ -7107,8 +7196,9 @@
             "Anne-Marie Kermarrec",
             "Rishi Sharma"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-29",
           "file_path": "",
           "arxiv_id": "2601.22037"
         },
@@ -7188,8 +7278,9 @@
             "Linbo Liu",
             "Ge Yan"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-10",
           "file_path": "",
           "arxiv_id": "2605.09252"
         },
@@ -7269,7 +7360,8 @@
             "Zhangyue Yin"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-04",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-08",
           "file_path": "",
           "arxiv_id": "2509.06736"
         },
@@ -7349,8 +7441,9 @@
             "Peng Di",
             "Cong Li"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-11",
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-21",
           "file_path": "",
           "arxiv_id": "2504.14872"
         },
@@ -7435,6 +7528,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-18",
           "file_path": "",
           "arxiv_id": "2406.12276"
         },
@@ -7518,6 +7612,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-18",
           "file_path": "",
           "arxiv_id": "2406.12793"
         },
@@ -7610,7 +7705,8 @@
             "Dongdong Chen"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-08",
           "file_path": "",
           "arxiv_id": "2410.10872"
         },
@@ -7696,6 +7792,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-12",
+          "arxiv_v1_date": "2024-12-02",
           "file_path": "",
           "arxiv_id": "2412.01130"
         },
@@ -7777,8 +7874,9 @@
             "Songyang Peng",
             "Jiarun Dai"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-27",
           "file_path": "",
           "arxiv_id": "2605.28071"
         },
@@ -7842,7 +7940,8 @@
             "Dawei Zhu"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-11",
+          "publication_date": "2023-06",
+          "arxiv_v1_date": "2023-06-11",
           "file_path": "",
           "arxiv_id": "2306.06624"
         },
@@ -7921,8 +8020,9 @@
             "MEIZHI ZHONG",
             "KEHAI CHEN"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-01",
           "file_path": "",
           "arxiv_id": "2604.00835"
         },
@@ -8007,7 +8107,8 @@
             "Yizhe Zhang"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-08",
+          "arxiv_v1_date": "2024-08-08",
           "file_path": "",
           "arxiv_id": "2408.04682"
         },
@@ -8085,8 +8186,9 @@
             "Xiao Zhang",
             "Mingyi Li"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-29",
           "file_path": "",
           "arxiv_id": "2504.20462"
         },
@@ -8168,7 +8270,8 @@
             "Kailong Wang"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-08",
+          "arxiv_v1_date": "2024-08-08",
           "file_path": "",
           "arxiv_id": "2408.04344"
         },
@@ -8246,7 +8349,8 @@
             "Axel Dunkel"
           ],
           "publication_year": 2026,
-          "publication_date": "2026-04",
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-04",
           "file_path": "",
           "arxiv_id": "2605.05247"
         },
@@ -8324,8 +8428,9 @@
             "Owais Kazi",
             "Shreyas Subramanian"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-12",
+          "arxiv_v1_date": "2025-12-17",
           "file_path": "",
           "arxiv_id": "2512.15943"
         },
@@ -8405,7 +8510,8 @@
             "Junyoung Sung"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-14",
           "file_path": "",
           "arxiv_id": "2510.12218"
         },
@@ -8485,8 +8591,9 @@
             "Ruiyi Zhang",
             "Meixi Du"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-07",
           "file_path": "",
           "arxiv_id": "2605.05758"
         },
@@ -8565,7 +8672,8 @@
             "Anmol Gulati"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-11",
+          "arxiv_v1_date": "2025-11-22",
           "file_path": "",
           "arxiv_id": "2511.18194"
         },
@@ -8644,8 +8752,9 @@
             "T Pranav Kutralingam",
             "Ogochukwu N. Okoani"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-08",
           "file_path": "",
           "arxiv_id": "2601.05366"
         },
@@ -8725,7 +8834,8 @@
             "Hongyang Zhang"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-06",
           "file_path": "",
           "arxiv_id": "2402.04253"
         },
@@ -8804,8 +8914,9 @@
             "Basheer Qolomany",
             "Samir Brahim Belhaouari"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-19",
           "file_path": "",
           "arxiv_id": "2504.14126"
         },
@@ -8886,7 +8997,8 @@
             "Qiuyang Wang"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-24",
           "file_path": "",
           "arxiv_id": "2506.19998"
         },
@@ -8967,7 +9079,8 @@
             "Zia Qi"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-26",
           "file_path": "",
           "arxiv_id": "2410.20211"
         },
@@ -9048,7 +9161,8 @@
             "Matthew Fernandez"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-01",
           "file_path": "",
           "arxiv_id": "2510.01524"
         },
@@ -9130,7 +9244,8 @@
             "Xu Wang"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-17",
           "file_path": "",
           "arxiv_id": "2410.13610"
         },
@@ -9210,7 +9325,8 @@
             "Dujian Ding"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-05",
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-03",
           "file_path": "",
           "arxiv_id": "2411.01643"
         },
@@ -9289,8 +9405,9 @@
             "Yifan Yang",
             "Jinjian Li"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-03",
           "file_path": "",
           "arxiv_id": "2504.02623"
         },
@@ -9367,8 +9484,9 @@
             "Andreas Karatzas",
             "Iraklis Anagnostopoulos"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-29",
           "file_path": "",
           "arxiv_id": "2504.20348"
         },
@@ -9449,8 +9567,9 @@
             "Jifan Yu",
             "Zijun Yao"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-08",
+          "publication_year": 2024,
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-24",
           "file_path": "",
           "arxiv_id": "2405.15165"
         },
@@ -9529,7 +9648,8 @@
             "Ashutosh Adhikari"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-29",
           "file_path": "",
           "arxiv_id": "2410.21627"
         },
@@ -9599,8 +9719,9 @@
             "Ekaterina Taktasheva",
             "Jeff Dalton"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_year": 2025,
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-25",
           "file_path": "",
           "arxiv_id": "2506.20409"
         },
@@ -9679,8 +9800,9 @@
             "Xue Xiao",
             "Ping Yin"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-14",
           "file_path": "",
           "arxiv_id": "2507.10630"
         },
@@ -9761,6 +9883,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-11",
+          "arxiv_v1_date": "2025-11-23",
           "file_path": "",
           "arxiv_id": "2511.19483"
         },
@@ -9840,7 +9963,8 @@
             "Alexandros Papangelis"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-07",
+          "arxiv_v1_date": "2024-07-18",
           "file_path": "",
           "arxiv_id": "2407.13945"
         },
@@ -9921,7 +10045,8 @@
             "Daniel Truhn"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-02",
+          "arxiv_v1_date": "2025-02-17",
           "file_path": "",
           "arxiv_id": "2502.11705"
         },
@@ -10003,6 +10128,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-17",
           "file_path": "",
           "arxiv_id": "2406.11200"
         },
@@ -10086,7 +10212,8 @@
             "Siddharth Jha"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-05",
+          "publication_date": "2024-09",
+          "arxiv_v1_date": "2024-09-01",
           "file_path": "",
           "arxiv_id": "2409.00608"
         },
@@ -10165,8 +10292,9 @@
             "Anis Koubaa",
             "Khaled Gabr"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-14",
           "file_path": "",
           "arxiv_id": "2509.13352"
         },
@@ -10245,8 +10373,9 @@
             "Saketh Reddy Karraa",
             "Theja Tulabandhula"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2023,
+          "publication_date": "2023-11",
+          "arxiv_v1_date": "2023-11-20",
           "file_path": "",
           "arxiv_id": "2311.12241"
         },
@@ -10325,7 +10454,8 @@
             "Ziyu Hou"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-08",
+          "arxiv_v1_date": "2024-08-29",
           "file_path": "",
           "arxiv_id": "2409.00135"
         },
@@ -10408,6 +10538,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-12",
+          "arxiv_v1_date": "2025-12-12",
           "file_path": "",
           "arxiv_id": "2512.11935"
         },
@@ -10489,7 +10620,8 @@
             "Zixuan Ling"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-11",
+          "publication_date": "2024-08",
+          "arxiv_v1_date": "2024-08-31",
           "file_path": "",
           "arxiv_id": "2409.00557"
         },
@@ -10570,6 +10702,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-12",
+          "arxiv_v1_date": "2024-12-20",
           "file_path": "",
           "arxiv_id": "2412.15660"
         },
@@ -10651,7 +10784,8 @@
             "Ziyou Jiang"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-21",
           "file_path": "",
           "arxiv_id": "2507.15296"
         },
@@ -10732,7 +10866,8 @@
             "Liming Zhu"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-08",
           "file_path": "",
           "arxiv_id": "2411.05285"
         },
@@ -10810,7 +10945,8 @@
             "Sk. Sabit Bin Mosaddek"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-15",
           "file_path": "",
           "arxiv_id": "2411.10129"
         },
@@ -10889,8 +11025,9 @@
             "Jingqing Ruan",
             "Yihong Chen"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2023,
+          "publication_date": "2023-11",
+          "arxiv_v1_date": "2023-11-19",
           "file_path": "",
           "arxiv_id": "2311.11315"
         },
@@ -10971,8 +11108,9 @@
             "Tobias Küster",
             "Oskar F. Kupke"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-12",
           "file_path": "",
           "arxiv_id": "2601.09750"
         },
@@ -11054,7 +11192,8 @@
             "Subhajit Chaudhury"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-23",
           "file_path": "",
           "arxiv_id": "2402.15491"
         },
@@ -11145,6 +11284,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-10",
           "file_path": "",
           "arxiv_id": "2410.07745"
         },
@@ -11222,8 +11362,9 @@
             "Francisco Cruz",
             "Matthew E. Taylor"
           ],
-          "publication_year": 2021,
-          "publication_date": "2021-09",
+          "publication_year": 2020,
+          "publication_date": "2020-07",
+          "arxiv_v1_date": "2020-07-03",
           "file_path": "",
           "arxiv_id": "2007.01544"
         },
@@ -11299,8 +11440,9 @@
             "Ella Rabinovich",
             "Ateret Anaby-Tavor"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-01",
           "file_path": "",
           "arxiv_id": "2504.00914"
         },
@@ -11377,8 +11519,9 @@
           "authors": [
             "Diomidis Katzourakis"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-18",
           "file_path": "",
           "arxiv_id": "2501.10839"
         },
@@ -11457,8 +11600,9 @@
             "Francisco Ribeiro",
             "Sarah Nadi"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-29",
           "file_path": "",
           "arxiv_id": "2509.25378"
         },
@@ -11538,8 +11682,9 @@
             "Ying Xiong",
             "Shangyu Wu"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_year": 2025,
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-20",
           "file_path": "",
           "arxiv_id": "2508.14323"
         },
@@ -11621,8 +11766,9 @@
             "Zenghui Yuan",
             "Guiyao Tie"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-28",
           "file_path": "",
           "arxiv_id": "2504.19793"
         },
@@ -11702,7 +11848,8 @@
             "Sven Kreitlein"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-08",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-13",
           "file_path": "",
           "arxiv_id": "2510.11300"
         },
@@ -11781,8 +11928,9 @@
             "Hui Cai",
             "Xierui Song"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_year": 2023,
+          "publication_date": "2023-10",
+          "arxiv_v1_date": "2023-10-06",
           "file_path": "",
           "arxiv_id": "2310.04474"
         },
@@ -11862,7 +12010,8 @@
             "Yiming Zeng"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-10",
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-02",
           "file_path": "",
           "arxiv_id": "2411.01114"
         },
@@ -11948,6 +12097,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-12",
+          "arxiv_v1_date": "2024-12-11",
           "file_path": "",
           "arxiv_id": "2412.08054"
         },
@@ -12027,8 +12177,9 @@
             "BoHan Li",
             "Xiaoming Shi"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-02",
+          "arxiv_v1_date": "2025-02-17",
           "file_path": "",
           "arxiv_id": "2502.12221"
         },
@@ -12111,6 +12262,7 @@
           ],
           "publication_year": 2023,
           "publication_date": "2023-12",
+          "arxiv_v1_date": "2023-12-06",
           "file_path": "",
           "arxiv_id": "2312.03815"
         },
@@ -12176,7 +12328,8 @@
             "Han Han"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-14",
           "file_path": "",
           "arxiv_id": "2405.08355"
         },
@@ -12255,7 +12408,8 @@
             "Alex Sheng"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-04",
+          "arxiv_v1_date": "2024-04-18",
           "file_path": "",
           "arxiv_id": "2404.11964"
         },
@@ -12335,6 +12489,7 @@
           ],
           "publication_year": 2023,
           "publication_date": "2023-10",
+          "arxiv_v1_date": "2023-10-18",
           "file_path": "",
           "arxiv_id": "2310.11954"
         },
@@ -12398,8 +12553,9 @@
             "Zohar Karnin",
             "Chen Amiraz"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-25",
           "file_path": "",
           "arxiv_id": "2601.17829"
         },
@@ -12483,6 +12639,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-23",
           "file_path": "",
           "arxiv_id": "2410.17950"
         },
@@ -12562,8 +12719,9 @@
             "Hongru Wang",
             "Yiwen Zhao"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-08",
+          "publication_year": 2026,
+          "publication_date": "2026-02",
+          "arxiv_v1_date": "2026-02-02",
           "file_path": "",
           "arxiv_id": "2602.02050"
         },
@@ -12651,6 +12809,7 @@
           ],
           "publication_year": 2023,
           "publication_date": "2023-09",
+          "arxiv_v1_date": "2023-09-02",
           "file_path": "",
           "arxiv_id": "2309.00986"
         },
@@ -12729,7 +12888,8 @@
             "Simeon Emanuilov"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-29",
           "file_path": "",
           "arxiv_id": "2506.23394"
         },
@@ -12813,7 +12973,8 @@
             "Daksh Mittal"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-07",
+          "publication_date": "2025-11",
+          "arxiv_v1_date": "2025-11-11",
           "file_path": "",
           "arxiv_id": "2511.09572"
         },
@@ -12895,7 +13056,8 @@
             "Philipp Zagar"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-01",
+          "arxiv_v1_date": "2024-01-25",
           "file_path": "",
           "arxiv_id": "2402.01711"
         },
@@ -12975,8 +13137,9 @@
             "Zhuoyun Yu",
             "Xin Xie"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-06",
           "file_path": "",
           "arxiv_id": "2604.04804"
         },
@@ -13058,7 +13221,8 @@
             "Danny Liu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-02",
           "file_path": "",
           "arxiv_id": "2510.02546"
         },
@@ -13139,8 +13303,9 @@
             "Ziyun Zhang",
             "Zile He"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-08",
+          "publication_year": 2026,
+          "publication_date": "2026-02",
+          "arxiv_v1_date": "2026-02-12",
           "file_path": "",
           "arxiv_id": "2602.11782"
         },
@@ -13219,8 +13384,9 @@
             "Han Zhao",
             "Rui Ma"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-03",
+          "arxiv_v1_date": "2026-03-19",
           "file_path": "",
           "arxiv_id": "2603.18897"
         },
@@ -13303,8 +13469,9 @@
             "Katerina Margatina",
             "James Gung"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-02",
           "file_path": "",
           "arxiv_id": "2506.01859"
         },
@@ -13384,7 +13551,8 @@
             "Michael Fore"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-07",
           "file_path": "",
           "arxiv_id": "2405.17438"
         },
@@ -13463,8 +13631,9 @@
             "Mislav Balunovic",
             "Maximilian Baader"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-06",
           "file_path": "",
           "arxiv_id": "2503.04479"
         },
@@ -13547,7 +13716,8 @@
             "Sheng Liu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-02",
+          "arxiv_v1_date": "2025-02-16",
           "file_path": "",
           "arxiv_id": "2502.11271"
         },
@@ -13642,6 +13812,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-11",
           "file_path": "",
           "arxiv_id": "2507.10593"
         },
@@ -13720,8 +13891,9 @@
             "Ahmed Akakzia",
             "Hugo Caselles-Dupre"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_year": 2021,
+          "publication_date": "2021-05",
+          "arxiv_v1_date": "2021-05-25",
           "file_path": "",
           "arxiv_id": "2105.11977"
         },
@@ -13802,8 +13974,9 @@
             "Stephanie Droop",
             "Christopher G. Lucas"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2023,
+          "publication_date": "2023-05",
+          "arxiv_v1_date": "2023-05-12",
           "file_path": "",
           "arxiv_id": "2305.07421"
         },
@@ -13882,8 +14055,9 @@
             "Zaixi Zhang",
             "Mengdi Wang"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-01",
           "file_path": "",
           "arxiv_id": "2507.02004"
         },
@@ -13963,8 +14137,9 @@
             "Lin Ge",
             "Yuhe Gao"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2023,
+          "publication_date": "2023-12",
+          "arxiv_v1_date": "2023-12-28",
           "file_path": "",
           "arxiv_id": "2312.17122"
         },
@@ -14044,7 +14219,8 @@
             "Jinlin Wu"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-14",
           "file_path": "",
           "arxiv_id": "2405.08272"
         },
@@ -14126,7 +14302,8 @@
             "Xiaolong Jin"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-09",
           "file_path": "",
           "arxiv_id": "2504.07079"
         },
@@ -14206,6 +14383,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-09",
           "file_path": "",
           "arxiv_id": "2507.08034"
         },
@@ -14289,7 +14467,8 @@
             "Wenqing Wang"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-27",
           "file_path": "",
           "arxiv_id": "2508.19598"
         },
@@ -14369,7 +14548,8 @@
             "Yilin Zhao"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-07",
+          "arxiv_v1_date": "2024-07-15",
           "file_path": "",
           "arxiv_id": "2407.12871"
         },
@@ -14450,8 +14630,9 @@
           "authors": [
             "Seng-Beng Ho"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2022,
+          "publication_date": "2022-06",
+          "arxiv_v1_date": "2022-06-02",
           "file_path": "",
           "arxiv_id": "2206.05273"
         },
@@ -14530,8 +14711,9 @@
             "Gabin An",
             "Shin Yoo"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-07",
+          "publication_year": 2023,
+          "publication_date": "2023-08",
+          "arxiv_v1_date": "2023-08-10",
           "file_path": "",
           "arxiv_id": "2308.05487"
         },
@@ -14612,8 +14794,9 @@
             "Haoping Yu",
             "Daniel Khashabi"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_year": 2023,
+          "publication_date": "2023-07",
+          "arxiv_v1_date": "2023-07-17",
           "file_path": "",
           "arxiv_id": "2307.08775"
         },
@@ -14696,7 +14879,8 @@
             "Robert Muller"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-14",
           "file_path": "",
           "arxiv_id": "2507.10820"
         },
@@ -14776,8 +14960,9 @@
             "Kua Chen",
             "Jose Antonio Hernández López"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-29",
           "file_path": "",
           "arxiv_id": "2509.00272"
         },
@@ -14859,7 +15044,8 @@
             "Eshaan Agarwal"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-15",
           "file_path": "",
           "arxiv_id": "2402.10051"
         },
@@ -14944,6 +15130,7 @@
           ],
           "publication_year": 2025,
           "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-23",
           "file_path": "",
           "arxiv_id": "2502.00032"
         },
@@ -15026,8 +15213,9 @@
             "Donghun Lee",
             "Shinbok Lee"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-02",
           "file_path": "",
           "arxiv_id": "2504.02882"
         },
@@ -15107,8 +15295,9 @@
             "Lovis Heindrich",
             "Falk Lieder"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-10",
+          "publication_year": 2024,
+          "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-06",
           "file_path": "",
           "arxiv_id": "2406.04082"
         },
@@ -15189,7 +15378,8 @@
             "Yu Su"
           ],
           "publication_year": 2021,
-          "publication_date": "2021-06",
+          "publication_date": "2021-12",
+          "arxiv_v1_date": "2021-12-09",
           "file_path": "",
           "arxiv_id": "2112.05209"
         },
@@ -15266,8 +15456,9 @@
           "authors": [
             "Mamdouh Alenezi"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-02",
+          "arxiv_v1_date": "2026-02-11",
           "file_path": "",
           "arxiv_id": "2602.10479"
         },
@@ -15335,6 +15526,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-09",
+          "arxiv_v1_date": "2024-09-02",
           "file_path": "",
           "arxiv_id": "2409.00920"
         },
@@ -15421,6 +15613,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-06",
+          "arxiv_v1_date": "2026-06-04",
           "file_path": "",
           "arxiv_id": "2606.06387"
         },
@@ -15502,8 +15695,9 @@
             "Zijian Zhang",
             "Daqing He"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-09",
           "file_path": "",
           "arxiv_id": "2601.05466"
         },
@@ -15583,7 +15777,8 @@
             "Yize Cheng"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-23",
           "file_path": "",
           "arxiv_id": "2505.18135"
         },
@@ -15662,8 +15857,9 @@
             "Xuezhou Zhang",
             "Yuzhe Ma"
           ],
-          "publication_year": 2021,
-          "publication_date": "2021-06",
+          "publication_year": 2020,
+          "publication_date": "2020-09",
+          "arxiv_v1_date": "2020-09-05",
           "file_path": "",
           "arxiv_id": "2009.02476"
         },
@@ -15744,7 +15940,8 @@
             "Fenno F. Heath III"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-07",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-18",
           "file_path": "",
           "arxiv_id": "2510.16470"
         },
@@ -15826,7 +16023,8 @@
             "Chao Shang"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-30",
           "file_path": "",
           "arxiv_id": "2509.25624"
         },
@@ -15907,7 +16105,8 @@
             "Jesse E. Simsarian"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-09",
+          "arxiv_v1_date": "2024-09-28",
           "file_path": "",
           "arxiv_id": "2410.10831"
         },
@@ -15985,7 +16184,8 @@
             "Wei Sun"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-14",
           "file_path": "",
           "arxiv_id": "2402.09615"
         },
@@ -16066,7 +16266,8 @@
             "Junru Lu"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-10",
           "file_path": "",
           "arxiv_id": "2406.06379"
         },
@@ -16146,8 +16347,9 @@
             "Zhenhailong Wang",
             "Rushi Wang"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-03",
+          "arxiv_v1_date": "2026-03-09",
           "file_path": "",
           "arxiv_id": "2603.07978"
         },
@@ -16229,7 +16431,8 @@
             "Jennifer Reynolds"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-06",
           "file_path": "",
           "arxiv_id": "2505.03985"
         },
@@ -16310,8 +16513,9 @@
             "Yiming Huang",
             "Jinxiang Meng"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_year": 2025,
+          "publication_date": "2025-02",
+          "arxiv_v1_date": "2025-02-20",
           "file_path": "",
           "arxiv_id": "2502.14848"
         },
@@ -16396,7 +16600,8 @@
             "Zhen Wang"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-10",
+          "publication_date": "2023-05",
+          "arxiv_v1_date": "2023-05-19",
           "file_path": "",
           "arxiv_id": "2305.11554"
         },
@@ -16479,7 +16684,8 @@
             "Lincoln Everett"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-02",
+          "arxiv_v1_date": "2025-02-10",
           "file_path": "",
           "arxiv_id": "2502.07056"
         },
@@ -16545,7 +16751,8 @@
             "Ilya Kovalenko"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-04",
           "file_path": "",
           "arxiv_id": "2406.01893"
         },
@@ -16624,8 +16831,9 @@
             "Qiuyang Wang",
             "Yukun Zhang"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_year": 2025,
+          "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-28",
           "file_path": "",
           "arxiv_id": "2501.16945"
         },
@@ -16706,7 +16914,8 @@
             "Zijun Liu"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-12",
           "file_path": "",
           "arxiv_id": "2402.07744"
         },
@@ -16785,8 +16994,9 @@
             "Yifei Ming",
             "Shafiq Joty"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-03",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-18",
           "file_path": "",
           "arxiv_id": "2605.17734"
         },
@@ -16874,7 +17084,8 @@
             "Binbin Zhao"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-25",
           "file_path": "",
           "arxiv_id": "2509.21011"
         },
@@ -16956,7 +17167,8 @@
             "Gerome Bovet"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-15",
           "file_path": "",
           "arxiv_id": "2405.09318"
         },
@@ -17035,7 +17247,8 @@
             "Richard Shin"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-06",
+          "publication_date": "2023-11",
+          "arxiv_v1_date": "2023-11-15",
           "file_path": "",
           "arxiv_id": "2311.10775"
         },
@@ -17116,7 +17329,8 @@
             "Akul Datta"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-02",
+          "arxiv_v1_date": "2025-02-12",
           "file_path": "",
           "arxiv_id": "2502.08820"
         },
@@ -17198,7 +17412,8 @@
             "David G. Nagy"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-29",
           "file_path": "",
           "arxiv_id": "2507.22255"
         },
@@ -17263,8 +17478,9 @@
             "Ke Wang",
             "Yifan Song"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-27",
           "file_path": "",
           "arxiv_id": "2506.21967"
         },
@@ -17341,8 +17557,9 @@
           "authors": [
             "Anisia Katinskaia"
           ],
-          "publication_year": 2021,
-          "publication_date": "2021-01",
+          "publication_year": 2025,
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-04",
           "file_path": "",
           "arxiv_id": "2505.02032"
         },
@@ -17422,8 +17639,9 @@
             "Paul Chen",
             "Deshank Baranwal"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_year": 2025,
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-26",
           "file_path": "",
           "arxiv_id": "2503.21036"
         },
@@ -17503,7 +17721,8 @@
             "Weiwen Liu"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-08",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-24",
           "file_path": "",
           "arxiv_id": "2410.18447"
         },
@@ -17587,8 +17806,9 @@
             "Ziyi Wang",
             "Yingzhou Lu"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-17",
           "file_path": "",
           "arxiv_id": "2605.17558"
         },
@@ -17669,7 +17889,8 @@
             "Xueqiang Lv"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-07",
+          "arxiv_v1_date": "2024-07-02",
           "file_path": "",
           "arxiv_id": "2407.12823"
         },
@@ -17758,7 +17979,8 @@
             "Khanh-Tung Tran"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-24",
           "file_path": "",
           "arxiv_id": "2510.00023"
         },
@@ -17841,8 +18063,9 @@
             "Mohammed Mouzam",
             "Mohammed Imran"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-02",
           "file_path": "",
           "arxiv_id": "2604.02023"
         },
@@ -17924,6 +18147,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-24",
           "file_path": "",
           "arxiv_id": "2605.24941"
         },
@@ -18006,7 +18230,8 @@
             "Samkutty Sabu"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-01",
           "file_path": "",
           "arxiv_id": "2410.00603"
         },
@@ -18090,8 +18315,9 @@
             "Qianhui Wu",
             "Xuchao Zhang"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-14",
           "file_path": "",
           "arxiv_id": "2604.13318"
         },
@@ -18170,8 +18396,9 @@
             "Luay Gharzeddine",
             "Samer Saab Jr"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-17",
           "file_path": "",
           "arxiv_id": "2604.22820"
         },
@@ -18254,7 +18481,8 @@
             "Kang Liu"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-12",
+          "arxiv_v1_date": "2024-12-01",
           "file_path": "",
           "arxiv_id": "2412.00722"
         },
@@ -18339,7 +18567,8 @@
             "Xin Liu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-09",
           "file_path": "",
           "arxiv_id": "2510.08640"
         },
@@ -18417,7 +18646,8 @@
             "Alonso Silva"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-06",
+          "arxiv_v1_date": "2024-06-15",
           "file_path": "",
           "arxiv_id": "2406.10574"
         },
@@ -18499,7 +18729,8 @@
             "Daniela Micucci"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-30",
           "file_path": "",
           "arxiv_id": "2506.11014"
         },
@@ -18576,7 +18807,8 @@
             "Kyusik Kim"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-28",
           "file_path": "",
           "arxiv_id": "2506.22853"
         },
@@ -18655,8 +18887,9 @@
             "Farris Atif",
             "Chieh Hsu"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-04",
           "file_path": "",
           "arxiv_id": "2501.02342"
         },
@@ -18743,7 +18976,8 @@
             "Gabe Gomes"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-10",
+          "publication_date": "2023-04",
+          "arxiv_v1_date": "2023-04-11",
           "file_path": "",
           "arxiv_id": "2304.05332"
         },
@@ -18826,8 +19060,9 @@
             "Xinyi Chen",
             "Maarten de Rijke"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-16",
           "file_path": "",
           "arxiv_id": "2601.11327"
         },
@@ -18906,8 +19141,9 @@
             "Tong Zhu",
             "Han Han"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-21",
           "file_path": "",
           "arxiv_id": "2503.16779"
         },
@@ -18988,7 +19224,8 @@
             "Peer-Timo Bremer"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-11",
           "file_path": "",
           "arxiv_id": "2505.07064"
         },
@@ -19067,7 +19304,8 @@
             "Dengcheng He"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-04",
+          "publication_date": "2023-03",
+          "arxiv_v1_date": "2023-03-23",
           "file_path": "",
           "arxiv_id": "2303.13041"
         },
@@ -19149,7 +19387,8 @@
             "I-Hung Hsu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-10",
           "file_path": "",
           "arxiv_id": "2503.07826"
         },
@@ -19230,7 +19469,8 @@
             "Boyang Xue"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-10",
+          "arxiv_v1_date": "2024-10-10",
           "file_path": "",
           "arxiv_id": "2410.19743"
         },
@@ -19310,7 +19550,8 @@
             "Chun-Liang Li"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-06",
+          "publication_date": "2023-08",
+          "arxiv_v1_date": "2023-08-01",
           "file_path": "",
           "arxiv_id": "2308.00675"
         },
@@ -19391,8 +19632,9 @@
             "Uri Alon",
             "Yakir Yehuda"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2023,
+          "publication_date": "2023-06",
+          "arxiv_v1_date": "2023-06-09",
           "file_path": "",
           "arxiv_id": "2306.07941"
         },
@@ -19474,7 +19716,8 @@
             "Yankai Lin"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-09",
+          "publication_date": "2023-04",
+          "arxiv_v1_date": "2023-04-17",
           "file_path": "",
           "arxiv_id": "2304.08354"
         },
@@ -19559,8 +19802,9 @@
             "Zeinab Nezami",
             "Mohammed M. H. Qazzaz"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-07",
+          "arxiv_v1_date": "2025-07-29",
           "file_path": "",
           "arxiv_id": "2507.21696"
         },
@@ -19639,8 +19883,9 @@
             "Shen Gao",
             "Lingyong Yan"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-04",
+          "publication_year": 2024,
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-26",
           "file_path": "",
           "arxiv_id": "2405.16533"
         },
@@ -19722,7 +19967,8 @@
             "Liangwei Yang"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-09",
           "file_path": "",
           "arxiv_id": "2510.07768"
         },
@@ -19805,7 +20051,8 @@
             "Ville Kyrki"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-01",
+          "arxiv_v1_date": "2024-01-09",
           "file_path": "",
           "arxiv_id": "2401.04397"
         },
@@ -19882,8 +20129,9 @@
             "Yara Ahmed",
             "Serry Sibaee"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-06",
           "file_path": "",
           "arxiv_id": "2601.02749"
         },
@@ -19948,7 +20196,8 @@
             "Zichen Zhu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-09",
           "file_path": "",
           "arxiv_id": "2503.06708"
         },
@@ -20029,7 +20278,8 @@
             "Sameer Singh"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-05",
+          "publication_date": "2023-03",
+          "arxiv_v1_date": "2023-03-16",
           "file_path": "",
           "arxiv_id": "2303.09014"
         },
@@ -20114,8 +20364,9 @@
             "Zechen Li",
             "Hao Xue"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-11",
           "file_path": "",
           "arxiv_id": "2605.10064"
         },
@@ -20203,8 +20454,9 @@
             "Zheng Chen",
             "Zaifeng Pan"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-12",
           "file_path": "",
           "arxiv_id": "2605.15215"
         },
@@ -20284,8 +20536,9 @@
             "Wen Ye",
             "Yunyue Su"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-29",
           "file_path": "",
           "arxiv_id": "2601.21947"
         },
@@ -20368,8 +20621,9 @@
             "Yongsen Zheng",
             "Yicheng He"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-16",
           "file_path": "",
           "arxiv_id": "2601.10955"
         },
@@ -20451,6 +20705,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-07",
           "file_path": "",
           "arxiv_id": "2605.06737"
         },
@@ -20533,7 +20788,8 @@
             "Maraim Masoud"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-07",
+          "publication_date": "2025-10",
+          "arxiv_v1_date": "2025-10-29",
           "file_path": "",
           "arxiv_id": "2511.00074"
         },
@@ -20612,8 +20868,9 @@
             "Javier Luis Cnovas Izquierdo",
             "Gwendal Daniel"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2020,
+          "publication_date": "2020-07",
+          "arxiv_v1_date": "2020-07-20",
           "file_path": "",
           "arxiv_id": "2007.10503"
         },
@@ -20692,8 +20949,9 @@
             "Ming Yan",
             "Yunshu Bai"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-12",
+          "arxiv_v1_date": "2025-12-11",
           "file_path": "",
           "arxiv_id": "2512.10501"
         },
@@ -20773,8 +21031,9 @@
             "Qingwen Liang",
             "Matias Carrasco Kind"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-23",
           "file_path": "",
           "arxiv_id": "2505.18419"
         },
@@ -20858,8 +21117,9 @@
             "Moin Aminnaseri",
             "Pouya Pezeshkpour"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-20",
           "file_path": "",
           "arxiv_id": "2605.21781"
         },
@@ -20942,7 +21202,8 @@
             "Jitao Sang"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-05",
+          "arxiv_v1_date": "2024-05-13",
           "file_path": "",
           "arxiv_id": "2405.08035"
         },
@@ -21023,8 +21284,9 @@
             "Liqun Li",
             "Xu Zhang"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_year": 2023,
+          "publication_date": "2023-11",
+          "arxiv_v1_date": "2023-11-29",
           "file_path": "",
           "arxiv_id": "2311.17541"
         },
@@ -21107,8 +21369,9 @@
             "Xue Yang",
             "Longyue Wang"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-11",
           "file_path": "",
           "arxiv_id": "2605.10787"
         },
@@ -21188,8 +21451,9 @@
             "Jinhan Kim",
             "Paolo Tonella"
           ],
-          "publication_year": 2024,
-          "publication_date": null,
+          "publication_year": 2025,
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-12",
           "file_path": "",
           "arxiv_id": "2503.09385"
         },
@@ -21254,7 +21518,8 @@
             "Vamse Kumar Subbiah"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-09",
           "file_path": "",
           "arxiv_id": "2505.06416"
         },
@@ -21334,8 +21599,9 @@
             "Kailong Wang",
             "Ling Shi"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-22",
           "file_path": "",
           "arxiv_id": "2604.20316"
         },
@@ -21416,8 +21682,9 @@
             "Chenrui Fan",
             "Mahdi JafariRaviz"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-10",
+          "publication_year": 2026,
+          "publication_date": "2026-05",
+          "arxiv_v1_date": "2026-05-13",
           "file_path": "",
           "arxiv_id": "2605.14038"
         },
@@ -21499,7 +21766,8 @@
             "Hao Yu"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-22",
           "file_path": "",
           "arxiv_id": "2402.14672"
         },
@@ -21582,8 +21850,9 @@
             "Ziyu Liu",
             "Yuhang Zang"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-06",
           "file_path": "",
           "arxiv_id": "2508.04700"
         },
@@ -21665,7 +21934,8 @@
             "Akul Gupta"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_date": "2024-02",
+          "arxiv_v1_date": "2024-02-06",
           "file_path": "",
           "arxiv_id": "2402.06664"
         },
@@ -21744,8 +22014,9 @@
             "Lilin Xu",
             "Liekang Zeng"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-20",
           "file_path": "",
           "arxiv_id": "2505.14668"
         },
@@ -21826,8 +22097,9 @@
             "Peng Ping",
             "Zhengyu Guo"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-12",
+          "publication_year": 2025,
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-28",
           "file_path": "",
           "arxiv_id": "2505.22120"
         },
@@ -21913,7 +22185,8 @@
             "Michihito Kyo"
           ],
           "publication_year": 2026,
-          "publication_date": "2026-03",
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-08",
           "file_path": "",
           "arxiv_id": "2604.08602"
         },
@@ -21999,6 +22272,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-21",
           "file_path": "",
           "arxiv_id": "2604.18934"
         },
@@ -22080,7 +22354,8 @@
             "Graham Neubig"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-04",
+          "arxiv_v1_date": "2025-04-09",
           "file_path": "",
           "arxiv_id": "2504.06821"
         },
@@ -22160,8 +22435,9 @@
             "Can Lv",
             "Guibin Zhang"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-06",
+          "arxiv_v1_date": "2026-06-01",
           "file_path": "",
           "arxiv_id": "2606.01779"
         },
@@ -22246,6 +22522,7 @@
           ],
           "publication_year": 2024,
           "publication_date": "2024-09",
+          "arxiv_v1_date": "2024-09-05",
           "file_path": "",
           "arxiv_id": "2409.03215"
         },
@@ -22328,8 +22605,9 @@
             "Yinheng Li",
             "Michael Solodko"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-28",
           "file_path": "",
           "arxiv_id": "2601.21123"
         },
@@ -22411,6 +22689,7 @@
           ],
           "publication_year": 2026,
           "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-09",
           "file_path": "",
           "arxiv_id": "2601.05513"
         },
@@ -22492,7 +22771,8 @@
             "Lin Zhong"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-12",
+          "arxiv_v1_date": "2024-12-09",
           "file_path": "",
           "arxiv_id": "2412.07017"
         },
@@ -22574,8 +22854,9 @@
             "Chong Deng",
             "Jiaqing Liu"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-04",
+          "arxiv_v1_date": "2026-04-10",
           "file_path": "",
           "arxiv_id": "2605.28835"
         },
@@ -22656,7 +22937,8 @@
             "Zengzhuang Xu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-06",
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-07",
           "file_path": "",
           "arxiv_id": "2508.05118"
         },
@@ -22735,7 +23017,8 @@
             "Vineeth Sai Narajala"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-04",
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-02",
           "file_path": "",
           "arxiv_id": "2506.01900"
         },
@@ -22816,8 +23099,9 @@
             "Gyuhyeon Seo",
             "Cheongsu Lim"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-10",
+          "publication_year": 2025,
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-01",
           "file_path": "",
           "arxiv_id": "2503.00564"
         },
@@ -22897,7 +23181,8 @@
             "King Zhu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-10",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-29",
           "file_path": "",
           "arxiv_id": "2509.25301"
         },
@@ -22979,8 +23264,9 @@
             "Ivan Kuznetsov",
             "Boris Shapkin"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-02",
+          "arxiv_v1_date": "2026-02-24",
           "file_path": "",
           "arxiv_id": "2602.21351"
         },
@@ -23061,8 +23347,9 @@
             "Pengcheng Huang",
             "Zhenghao Liu"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-19",
           "file_path": "",
           "arxiv_id": "2601.12762"
         },
@@ -23144,7 +23431,8 @@
             "Qingyun Pei"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-01",
+          "publication_date": "2024-04",
+          "arxiv_v1_date": "2024-04-29",
           "file_path": "",
           "arxiv_id": "2404.18470"
         },
@@ -23223,7 +23511,8 @@
             "Shi Feng"
           ],
           "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_date": "2024-12",
+          "arxiv_v1_date": "2024-12-04",
           "file_path": "",
           "arxiv_id": "2412.03096"
         },
@@ -23302,8 +23591,9 @@
             "Zhiyuan Wang",
             "Zhangqi Wang"
           ],
-          "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_year": 2026,
+          "publication_date": "2026-01",
+          "arxiv_v1_date": "2026-01-14",
           "file_path": "",
           "arxiv_id": "2601.09259"
         },
@@ -23387,7 +23677,8 @@
             "Jinyi Niu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-09",
+          "arxiv_v1_date": "2025-09-11",
           "file_path": "",
           "arxiv_id": "2509.09292"
         },
@@ -23465,8 +23756,9 @@
             "David Isele",
             "Enna Sachdeva"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-08",
+          "publication_year": 2025,
+          "publication_date": "2025-01",
+          "arxiv_v1_date": "2025-01-27",
           "file_path": "",
           "arxiv_id": "2501.16539"
         },
@@ -23544,7 +23836,8 @@
             "Jin Xiao"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-05",
+          "arxiv_v1_date": "2025-05-27",
           "file_path": "",
           "arxiv_id": "2505.21569"
         },
@@ -23626,7 +23919,8 @@
             "Rahul Somasundaram"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-04",
+          "publication_date": "2025-06",
+          "arxiv_v1_date": "2025-06-27",
           "file_path": "",
           "arxiv_id": "2506.22653"
         },
@@ -23709,7 +24003,8 @@
             "Franziska Roesner"
           ],
           "publication_year": 2023,
-          "publication_date": "2023-08",
+          "publication_date": "2023-09",
+          "arxiv_v1_date": "2023-09-19",
           "file_path": "",
           "arxiv_id": "2309.10254"
         },
@@ -23789,7 +24084,8 @@
             "Yuchen Niu"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-03",
+          "arxiv_v1_date": "2025-03-26",
           "file_path": "",
           "arxiv_id": "2503.20527"
         },
@@ -23871,7 +24167,8 @@
             "Sanghyun Hong"
           ],
           "publication_year": 2025,
-          "publication_date": "2025-01",
+          "publication_date": "2025-08",
+          "arxiv_v1_date": "2025-08-23",
           "file_path": "",
           "arxiv_id": "2508.17155"
         },
@@ -23953,7 +24250,8 @@
             "Xiaoxue Ren"
           ],
           "publication_year": 2024,
-          "publication_date": null,
+          "publication_date": "2024-11",
+          "arxiv_v1_date": "2024-11-16",
           "file_path": "",
           "arxiv_id": "2411.10714"
         },
@@ -24034,8 +24332,9 @@
             "Tianyun Liu",
             "Mengxiao Song"
           ],
-          "publication_year": 2024,
-          "publication_date": "2024-06",
+          "publication_year": 2025,
+          "publication_date": "2025-02",
+          "arxiv_v1_date": "2025-02-21",
           "file_path": "",
           "arxiv_id": "2502.15538"
         },
@@ -24119,6 +24418,7 @@
           ],
           "publication_year": 2023,
           "publication_date": "2023-05",
+          "arxiv_v1_date": "2023-05-23",
           "file_path": "",
           "arxiv_id": "2305.14322"
         },
@@ -24196,6 +24496,7 @@
           ],
           "publication_year": 2023,
           "publication_date": "2023-04",
+          "arxiv_v1_date": "2023-04-11",
           "file_path": "",
           "arxiv_id": "2304.05376"
         },
